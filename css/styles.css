@@ -1,0 +1,225 @@
+/* Paleta base y bordes */
+:root {
+  color-scheme: dark;
+  --bg: #0D0B12;
+  --surface: #161221;
+  --ink: #F3EEF8;
+  --muted: #A89BB9;
+  --lilac: #C49BFF;
+  --magenta: #FF2E97;
+  --cyan: #2CE6E0;
+  --border-rest: rgba(196, 155, 255, 0.34);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  background-image:
+    linear-gradient(to right, rgba(196, 155, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(196, 155, 255, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+  background-position: -1px -1px;
+}
+
+/* Relieve neón para títulos y acentos */
+.neon-title-lilac {
+  color: #F3EEF8;
+  text-shadow:
+    0 0 10px rgba(196, 155, 255, 0.45),
+    0 0 24px rgba(196, 155, 255, 0.22);
+}
+
+.neon-title-magenta {
+  color: #FF2E97;
+  text-shadow:
+    0 0 10px rgba(255, 46, 151, 0.52),
+    0 0 24px rgba(196, 155, 255, 0.28);
+}
+
+.neon-sub {
+  text-shadow: 0 0 12px rgba(196, 155, 255, 0.45);
+}
+
+.neon-relief-subtle {
+  text-shadow: 0 0 14px rgba(196, 155, 255, 0.25);
+}
+
+/* Tarjetas con esquinas tipo HUD; el glow magenta se activa en hover */
+.card-hud {
+  position: relative;
+  background-color: var(--surface);
+  border: 1px solid var(--border-rest);
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px rgba(196, 155, 255, 0.06), 0 8px 20px rgba(0, 0, 0, 0.32);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card-hud:hover {
+  border-color: var(--magenta);
+  box-shadow:
+    0 0 24px rgba(255, 46, 151, 0.24),
+    inset 0 0 12px rgba(255, 46, 151, 0.08),
+    0 10px 28px rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px);
+}
+
+.hud-c {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  transition: border-color 0.2s ease, filter 0.2s ease;
+}
+
+.hud-tl { top: 7px; left: 7px; border-top: 1.5px solid rgba(196, 155, 255, 0.7); border-left: 1.5px solid rgba(196, 155, 255, 0.7); }
+.hud-tr { top: 7px; right: 7px; border-top: 1.5px solid rgba(44, 230, 224, 0.55); border-right: 1.5px solid rgba(44, 230, 224, 0.55); }
+.hud-bl { bottom: 7px; left: 7px; border-bottom: 1.5px solid rgba(44, 230, 224, 0.55); border-left: 1.5px solid rgba(44, 230, 224, 0.55); }
+.hud-br { bottom: 7px; right: 7px; border-bottom: 1.5px solid rgba(196, 155, 255, 0.7); border-right: 1.5px solid rgba(196, 155, 255, 0.7); }
+
+.card-hud:hover .hud-c {
+  border-color: var(--cyan);
+  filter: drop-shadow(0 0 5px rgba(44, 230, 224, 0.65));
+}
+
+/* Botones y pestañas */
+.btn-lilac {
+  border: 1px solid rgba(196, 155, 255, 0.7);
+  background-color: rgba(22, 18, 33, 0.92);
+  color: var(--ink);
+  box-shadow: 0 0 12px rgba(196, 155, 255, 0.14);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+.btn-lilac:hover,
+.btn-lilac:focus-visible {
+  border-color: var(--magenta);
+  background-color: rgba(255, 46, 151, 0.14);
+  box-shadow: 0 0 18px rgba(255, 46, 151, 0.34), inset 0 0 8px rgba(255, 46, 151, 0.14);
+  color: #ffffff;
+  outline: none;
+}
+
+.btn-ghost {
+  border: 1px solid rgba(196, 155, 255, 0.34);
+  color: var(--muted);
+  transition: border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn-ghost:hover,
+.btn-ghost:focus-visible {
+  border-color: var(--cyan);
+  color: var(--ink);
+  box-shadow: 0 0 12px rgba(44, 230, 224, 0.18);
+  outline: none;
+}
+
+.tab-pill {
+  border: 1px solid rgba(196, 155, 255, 0.28);
+  color: var(--muted);
+  background-color: rgba(13, 11, 18, 0.75);
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.tab-pill:hover {
+  box-shadow: 0 0 10px rgba(196, 155, 255, 0.22);
+  border-color: var(--lilac);
+  color: var(--ink);
+}
+
+.tab-pill.active {
+  border-color: var(--magenta);
+  color: #ffffff;
+  background-color: rgba(255, 46, 151, 0.16);
+  box-shadow: 0 0 12px rgba(255, 46, 151, 0.24);
+}
+
+/* Aparición progresiva al hacer scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px) scale(0.985);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Modales nativos */
+.btn-close-neon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 6px;
+  background: #120D1D;
+  border: 1px solid rgba(196, 155, 255, 0.45);
+  color: #C49BFF;
+}
+
+.btn-close-neon:hover,
+.btn-close-neon:focus-visible {
+  border-color: var(--magenta);
+  background: rgba(255, 46, 151, 0.16);
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(255, 46, 151, 0.38);
+}
+
+.stack-tag {
+  border: 1px solid rgba(196, 155, 255, 0.42);
+  background: rgba(196, 155, 255, 0.08);
+  color: #E6D5FF;
+  box-shadow: 0 0 10px rgba(196, 155, 255, 0.1);
+  transition: border-color 0.18s ease;
+}
+
+.card-hud:hover .stack-tag {
+  border-color: rgba(44, 230, 224, 0.45);
+}
+
+dialog.editorial-dialog {
+  color-scheme: dark;
+  background-color: #15111F;
+  color: #F3EEF8;
+  border: 1px solid rgba(196, 155, 255, 0.75);
+  border-radius: 8px;
+  max-width: 820px;
+  width: calc(100% - 2rem);
+  padding: 0;
+  box-shadow:
+    0 0 26px rgba(196, 155, 255, 0.28),
+    inset 0 0 12px rgba(196, 155, 255, 0.08),
+    0 24px 64px rgba(0, 0, 0, 0.82);
+}
+
+dialog.editorial-dialog::backdrop {
+  background: rgba(8, 6, 12, 0.82);
+  backdrop-filter: blur(5px);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+html {scroll-padding-top:84px}
+.area:hover,.area:focus-visible {border-color:var(--neonCyan,#2CE6E0)}
+.area span:last-child::after {content:" ↗";color:#C49BFF}
+#projModalBody img {max-height:60vh}
+@media(max-width:600px){
+  #qqPreviewFrame {overflow-wrap:anywhere}
+  .editorial-dialog .row {flex-wrap:wrap}
+  .area {padding:8px}
+}

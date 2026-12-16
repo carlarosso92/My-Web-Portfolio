@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio de Carla Rosso — Desarrollo de aplicaciones web y automatización con Python, PHP y SQL." />
+  <title>Carla Rosso — Desarrollo de software</title>
+
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/tailwind.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/visor.css" />
+</head>
+<body class="antialiased selection:bg-violetDeep/40 selection:text-ink">
+
+  <!-- Navegación principal -->
+  <header class="sticky top-0 z-40 bg-[#120D1D]/90 backdrop-blur-md border-b border-lilac/30 shadow-[0_4px_20px_rgba(13,11,18,0.65)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#inicio" class="font-mono text-sm font-semibold tracking-wider text-lilacLight hover:text-neonMagenta transition-colors">
+        CR <span class="text-neonMagenta">/</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 font-mono text-xs text-lilacLight/75">
+        <a href="#proyectos" class="hover:text-neonMagenta transition-colors">Proyectos</a>
+        <a href="#sobre-mi" class="hover:text-neonMagenta transition-colors">Sobre mí</a>
+        <a href="#contacto" class="hover:text-neonMagenta transition-colors">Contacto</a>
+      </nav>
+
+      <button
+        id="mobileMenuBtn"
+        type="button"
+        aria-label="Abrir menú"
+        class="md:hidden tab-pill font-mono text-[11px] px-2.5 py-1 rounded text-lilacLight"
+      >
+        MENÚ
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-[#120D1D] border-b border-lilac/25 px-4 py-3">
+      <nav class="flex flex-col gap-2 font-mono text-xs text-lilacLight/80">
+        <a href="#proyectos" class="mobile-nav-link py-1.5 hover:text-neonMagenta transition-colors">Proyectos</a>
+        <a href="#sobre-mi" class="mobile-nav-link py-1.5 hover:text-neonMagenta transition-colors">Sobre mí</a>
+        <a href="#contacto" class="mobile-nav-link py-1.5 hover:text-neonMagenta transition-colors">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6">
+
+    <!-- Portada y mapa estelar -->
+    <section id="inicio" class="py-16 sm:py-24 border-b border-lilac/15">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        <div class="lg:col-span-7">
+          <p class="font-mono text-[11px] sm:text-xs tracking-[0.16em] uppercase text-neonCyan mb-5 flex items-center gap-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-neonCyan shadow-[0_0_8px_#2CE6E0]"></span>
+            <span>DESARROLLO DE SOFTWARE · VALPARAÍSO, CHILE</span>
+          </p>
+
+          <h1 class="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.06] mb-5">
+            <span class="neon-title-lilac">Carla</span> <span class="neon-title-magenta">Rosso</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl mb-8">
+            Desarrollo aplicaciones web y automatizaciones con Python, PHP y SQL, cuidando tanto la lógica detrás de los datos como la experiencia visual.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a
+              href="#proyectos"
+              class="btn-lilac font-mono text-xs sm:text-sm px-5 py-3 rounded inline-flex items-center gap-2"
+            >
+              <span>Ver proyectos</span>
+              <span class="text-neonMagenta">↓</span>
+            </a>
+            <a
+              href="#contacto"
+              class="font-mono text-xs sm:text-sm px-4 py-3 text-muted hover:text-lilacLight transition-colors inline-flex items-center gap-1.5"
+            >
+              <span>Contacto</span>
+              <span class="text-lilac">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Constelaciones en canvas (Sirius, Orión y Capricornio) -->
+        <div class="lg:col-span-5">
+          <div class="card-hud p-4 bg-obsidian/80">
+            <span class="hud-c hud-tl"></span>
+            <span class="hud-c hud-tr"></span>
+            <span class="hud-c hud-bl"></span>
+            <span class="hud-c hud-br"></span>
+
+            <div class="flex items-center justify-between font-mono text-[10px] tracking-widest uppercase mb-2.5 px-1">
+              <span id="astroTitle" class="text-lilac">ASTRO_MAP // SIRIUS</span>
+              <span id="astroCoords" class="text-neonCyan flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-neonCyan shadow-[0_0_6px_#2CE6E0]"></span>
+                RA 06h 45m · DEC -16°
+              </span>
+            </div>
+
+            <div
+              id="constellationWrap"
+              class="relative h-[280px] sm:h-[310px] w-full overflow-hidden rounded bg-[#0A0810] border border-lilac/20"
+            >
+              <canvas
+                id="constellationCanvas"
+                class="block w-full h-full"
+                aria-label="Mapa estelar interactivo de constelaciones"
+              ></canvas>
+            </div>
+
+            <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 px-1">
+              <div class="flex flex-wrap items-center gap-1.5 font-mono text-[10px]" role="group" aria-label="Seleccionar constelación">
+                <button type="button" data-constellation="sirius" class="constellation-btn tab-pill active px-2.5 py-1 rounded">
+                  Sirius
+                </button>
+                <button type="button" data-constellation="orion" class="constellation-btn tab-pill px-2.5 py-1 rounded">
+                  Orión
+                </button>
+                <button type="button" data-constellation="capricornus" class="constellation-btn tab-pill px-2.5 py-1 rounded">
+                  Capricornio
+                </button>
+              </div>
+              <span class="font-mono text-[10px] text-muted hidden sm:inline">33°S · 71°W</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos (jerarquía 1 + 1 + 2 + 4) -->
+    <section id="proyectos" class="py-16 sm:py-24 border-b border-lilac/15 space-y-8">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="font-mono text-xs text-lilac neon-sub tracking-widest uppercase mb-1.5">Trabajo seleccionado</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">
+            <span class="neon-title-lilac">Proyectos</span> <span class="font-mono text-lg text-neonMagenta font-normal">[ 08 ]</span>
+          </h2>
+        </div>
+        <p class="font-mono text-xs text-muted">
+          Aplicaciones web y automatización
+        </p>
+      </div>
+
+      <!-- 01 / 08 · QueryQuest (Destacado) -->
+      <article class="reveal card-hud p-5 sm:p-7">
+        <span class="hud-c hud-tl"></span>
+        <span class="hud-c hud-tr"></span>
+        <span class="hud-c hud-bl"></span>
+        <span class="hud-c hud-br"></span>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+          <div class="lg:col-span-7 flex flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="flex flex-wrap items-center gap-1.5 font-mono text-[11px]" role="group" aria-label="Vistas de QueryQuest">
+                <button type="button" data-qq-tab="campamento" class="qq-tab tab-pill active px-2.5 py-1 rounded">
+                  Campamento
+                </button>
+                <button type="button" data-qq-tab="mapa" class="qq-tab tab-pill px-2.5 py-1 rounded">Mapa</button>
+                <button type="button" data-qq-tab="misiones" class="qq-tab tab-pill px-2.5 py-1 rounded">Misiones</button>
+                <button type="button" data-qq-tab="editor" class="qq-tab tab-pill px-2.5 py-1 rounded">
+                  Editor SQL
+                </button>
+                <button type="button" data-qq-tab="docente" class="qq-tab tab-pill px-2.5 py-1 rounded">
+                  Panel docente
+                </button>
+              </div>
+              <span class="font-mono text-[10px] text-neonCyan ">VISTA PREVIA</span>
+            </div>
+
+            <div id="qqPreviewFrame" class="flex-1 min-h-[260px] rounded border border-lilac/20 bg-obsidian p-4 flex flex-col justify-between">
+              <button type="button" class="project-cover"><img alt=""></button>
+              <p class="font-mono text-[11px] text-muted text-center py-1"></p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 font-mono text-xs mb-3">
+                <span class="text-muted"><span class="text-lilacLight">01</span> / 08</span>
+                <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">
+                  Educación interactiva
+                </span>
+              </div>
+
+              <h3 class="text-2xl sm:text-3xl font-bold text-ink neon-relief-subtle mb-3">QueryQuest</h3>
+
+
+              <p class="text-sm sm:text-base text-muted leading-relaxed mb-5">
+                Aventura de 30 misiones en tres regiones para practicar SQL, con editor interactivo y panel docente.
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span class="font-mono text-[11px] stack-tag px-2.5 py-0.5 rounded">JavaScript</span>
+                <span class="font-mono text-[11px] stack-tag px-2.5 py-0.5 rounded">PHP</span>
+                <span class="font-mono text-[11px] stack-tag px-2.5 py-0.5 rounded">MariaDB</span>
+                <span class="font-mono text-[11px] stack-tag px-2.5 py-0.5 rounded">CSS</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-lilac/15 flex flex-wrap items-center gap-3 font-mono text-xs">
+              <button type="button" onclick="openProjectModal('queryquest', 'capturas')" class="btn-lilac px-4 py-2 rounded">
+                Ver proyecto ↗
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="reveal card-hud p-5 sm:p-7" id="mum">
+        <span class="hud-c hud-tl"></span><span class="hud-c hud-tr"></span>
+        <span class="hud-c hud-bl"></span><span class="hud-c hud-br"></span>
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs mb-3">
+          <span class="text-muted"><span class="text-lilacLight">02</span> / 08</span>
+          <span class="text-neonCyan text-[10px] tracking-wider">PROYECTO REAL · COLABORATIVO</span>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+          <div>
+            <h3 class="text-xl font-bold text-ink neon-relief-subtle mb-2">MUM · Museo Urbano del Mayaca</h3>
+            <p class="font-mono text-xs text-lilacLight mb-3">Análisis de requisitos · Rediseño de base de datos · QA</p>
+            <p class="text-sm text-muted leading-relaxed mb-5">Analicé los requisitos, identifiqué a los actores y definí el alcance del sitio. Rehíce la base de datos en MySQL, diseñé el modelo entidad-relación y ejecuté pruebas manuales y automatizadas.</p>
+            <div class="flex flex-wrap gap-1.5 mb-5"><span class="stack-tag font-mono text-[11px] px-2 py-0.5 rounded">Análisis de requisitos</span><span class="stack-tag font-mono text-[11px] px-2 py-0.5 rounded">MySQL</span><span class="stack-tag font-mono text-[11px] px-2 py-0.5 rounded">SQL</span><span class="stack-tag font-mono text-[11px] px-2 py-0.5 rounded">Playwright</span><span class="stack-tag font-mono text-[11px] px-2 py-0.5 rounded">Postman</span></div>
+            <div class="flex flex-wrap gap-2 font-mono text-xs">
+              <button type="button" class="btn-lilac px-4 py-2 rounded" onclick="openProjectModal('mum','participacion')">Mi aporte por etapas</button>
+              <button type="button" class="btn-ghost px-4 py-2 rounded" onclick="openProjectModal('mum','qa')">Evidencias QA</button>
+              <button type="button" class="btn-ghost px-4 py-2 rounded" onclick="openProjectModal('mum','docs')">Documentación</button>
+              <a class="btn-ghost px-4 py-2 rounded inline-flex items-center" href="https://mum-front-qa.pages.dev/" target="_blank" rel="noopener noreferrer">Ver sitio QA ↗</a>
+            </div>
+          </div>
+          <div>
+            <button type="button" class="project-cover" onclick="openProjectModal('mum','capturas')" aria-label="Ver capturas de MUM">
+              <img src="assets/mum/mum-0.webp" alt="Catálogo de aves del humedal Mayaca" loading="lazy">
+            </button>
+            <p class="font-mono text-[11px] text-muted text-center py-1">Catálogo de aves · Entorno de QA</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Proyectos principales -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- 03 / 08 · Canasta básica -->
+        <article class="reveal card-hud p-5 sm:p-6 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between gap-2 font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">03</span> / 08</span>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">
+              Automatización
+            </span>
+          </div>
+
+          <h3 class="text-xl font-bold text-ink neon-relief-subtle mb-2">Canasta básica</h3>
+          <p class="text-sm text-muted leading-relaxed mb-4">
+            De una lista de compras a un informe de precios en Excel enviado por correo.
+          </p>
+
+          <div class="bg-obsidian/85 border border-lilac/15 rounded px-3 py-2.5 mb-4 flex flex-wrap items-center justify-between gap-1.5 font-mono text-[10px] sm:text-[11px]">
+            <span class="text-ink"><span class="text-lilac">01</span> Buscar (Selenium)</span>
+            <span class="text-neonCyan">→</span>
+            <span class="text-ink"><span class="text-lilac">02</span> Resumir (SQL Server)</span>
+            <span class="text-neonCyan">→</span>
+            <span class="text-ink"><span class="text-lilac">03</span> Entregar (Excel)</span>
+          </div>
+
+          <div class="bg-obsidian border border-lilac/20 rounded p-4 mb-5">
+            <div class="flex items-center justify-between font-mono text-[10px] text-muted mb-3">
+              <span>RANGO DE PRECIOS · MIN / PROM / MAX</span>
+              <span class="text-neonCyan">08 DIC 2024 · CLP</span>
+            </div>
+            <div id="canastaMiniChart" class="space-y-3"></div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5 mb-5 mt-auto">
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">Python</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">Selenium</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">SQL Server</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">Excel</span>
+          </div>
+
+          <div class="pt-4 border-t border-lilac/15 flex flex-wrap items-center gap-3 font-mono text-xs">
+            <button id="openCanastaModalBtn" type="button" class="btn-lilac px-4 py-2 rounded">
+              Explorar informe ↗
+            </button>
+            <button type="button" onclick="openProjectModal('canasta', 'capturas')" class="btn-ghost px-4 py-2 rounded">
+              Capturas ↗
+            </button>
+          </div>
+        </article>
+
+        <article class="reveal card-hud p-5 sm:p-6 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between gap-2 font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">04</span> / 08</span>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-lilac/30 text-lilacLight bg-obsidian/70">
+              Aplicación web
+            </span>
+          </div>
+
+          <h3 class="text-xl font-bold text-ink neon-relief-subtle mb-2">CinetecaWeb</h3>
+          <p class="text-sm text-muted leading-relaxed mb-4">
+            Catálogo web de películas con búsqueda, listas personales, reseñas y panel de administración.
+          </p>
+
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('cineteca', 'capturas')" aria-label="Abrir galería de CinetecaWeb">
+            <img src="assets/cineteca/cine-0.webp" alt="Catálogo principal" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 0)">Catálogo</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 1)">Ficha</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 2)">Perfil</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 3)">Admin</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5 mb-5">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Python</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Flask</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">SQLite</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
+          </div>
+
+          <div class="pt-4 border-t border-lilac/15 flex flex-wrap items-center gap-3 font-mono text-xs">
+            <button type="button" onclick="openProjectModal('cineteca', 'capturas')" class="btn-lilac px-4 py-2 rounded">
+              Ver proyecto ↗
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Más proyectos -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="reveal card-hud p-5 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">05</span> / 08</span>
+            <span class="text-[10px] text-muted uppercase">Gestión web</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-ink mb-2">Restaurante Siglo XXI</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+            Pedidos, cocina, bodega y finanzas conectados en un sistema web por roles.
+          </p>
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('siglo', 'capturas')" aria-label="Abrir galería de Restaurante Siglo XXI">
+            <img src="assets/restaurante-siglo-xxi/siglo-1.webp" alt="Carta digital" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 1)">Carta</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 2)">Cocina</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 3)">Bodega</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 4)">Finanzas</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">PHP</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">MySQL</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">CSS</span>
+          </div>
+
+          <div class="pt-3 border-t border-lilac/15 font-mono text-[11px]">
+            <button type="button" onclick="openProjectModal('siglo', 'capturas')" class="text-muted hover:text-lilacLight transition-colors">
+              Ver capturas y detalle ↗
+            </button>
+          </div>
+        </article>
+        <article class="reveal card-hud p-5 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">06</span> / 08</span>
+            <span class="text-[10px] text-muted uppercase">Comercio web</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-ink mb-2">Don Perico</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+            Catálogo de minimarket y paneles diferenciados para administración y empleados.
+          </p>
+
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('perico', 'capturas')" aria-label="Abrir galería de Don Perico">
+            <img src="assets/don-perico/perico-0.webp" alt="Inicio" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
+          </div>
+
+          <div class="pt-3 border-t border-lilac/15 font-mono text-[11px]">
+            <button type="button" onclick="openProjectModal('perico', 'capturas')" class="text-muted hover:text-lilacLight transition-colors">
+              Ver capturas y detalle ↗
+            </button>
+          </div>
+        </article>
+
+        <article class="reveal card-hud p-5 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">07</span> / 08</span>
+            <span class="text-[10px] text-muted uppercase">Gestión clínica</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-ink mb-2">SistemaVet</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+            Sistema para clínica veterinaria con módulos separados por área, incluyendo farmacia y laboratorio.
+          </p>
+
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('vet', 'capturas')" aria-label="Abrir galería de SistemaVet">
+            <img src="assets/sistemavet/vet-0.webp" alt="Acceso de empleados" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">CSS</span>
+          </div>
+
+          <div class="pt-3 border-t border-lilac/15 font-mono text-[11px]">
+            <button type="button" onclick="openProjectModal('vet', 'capturas')" class="text-muted hover:text-lilacLight transition-colors">
+              Ver captura y detalle ↗
+            </button>
+          </div>
+        </article>
+
+        <article class="reveal card-hud p-5 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">08</span> / 08</span>
+            <span class="text-[10px] text-muted uppercase">Inteligencia de negocios</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-ink mb-2">Gestión inteligente CESFAM</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+            Panel de atenciones, tiempos de espera y stock con datos simulados. Proyecto en colaboración con Felipe Cid.
+          </p>
+
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('cesfam', 'capturas')" aria-label="Abrir galería de Gestión inteligente CESFAM">
+            <img src="assets/cesfam/cesfam-0.webp" alt="Panel de seguimiento operativo" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Canvas</span>
+          </div>
+
+          <div class="pt-3 border-t border-lilac/15 font-mono text-[11px]">
+            <button type="button" onclick="openProjectModal('cesfam', 'capturas')" class="text-muted hover:text-lilacLight transition-colors">
+              Ver capturas y detalle ↗
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sobre mí y stack -->
+    <section id="sobre-mi" class="reveal py-16 sm:py-24 border-b border-lilac/15">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-5">
+          <p class="font-mono text-xs text-lilac neon-sub tracking-widest uppercase mb-2">Sobre mí</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-4 neon-title-lilac">Cómo trabajo</h2>
+          <div class="space-y-4 text-sm sm:text-base text-muted leading-relaxed">
+            <p class="text-ink/90">
+              En mis proyectos empiezo por entender quién va a usar el sistema y qué necesita hacer. Documento los requisitos, los procesos y las reglas de negocio antes de diseñar la base de datos.
+            </p>
+            <p>
+              Trabajo con PHP, Python (Flask) y bases de datos relacionales (MySQL, MariaDB, SQLite y SQL Server), y automatizo tareas con Selenium. En el Museo Urbano del Mayaca me encargué del análisis de requisitos y del rediseño de la base de datos. Después trabajé en QA con Playwright y Postman.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 reveal">
+          <p class="font-mono text-xs text-lilac tracking-widest uppercase mb-4">Herramientas</p>
+          <dl class="divide-y divide-lilac/15 border-t border-b border-lilac/15">
+            <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2 items-baseline">
+              <dt class="font-mono text-xs text-lilacLight uppercase tracking-wider">Interfaz</dt>
+              <dd class="sm:col-span-2 text-sm text-ink">HTML5 · CSS3 · JavaScript</dd>
+            </div>
+            <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2 items-baseline">
+              <dt class="font-mono text-xs text-lilacLight uppercase tracking-wider">Backend</dt>
+              <dd class="sm:col-span-2 text-sm text-ink">PHP · Python · Flask</dd>
+            </div>
+            <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2 items-baseline">
+              <dt class="font-mono text-xs text-lilacLight uppercase tracking-wider">Bases de datos</dt>
+              <dd class="sm:col-span-2 text-sm text-ink">MySQL · MariaDB · SQLite · SQL Server</dd>
+            </div>
+            <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2 items-baseline">
+              <dt class="font-mono text-xs text-lilacLight uppercase tracking-wider">Automatización y QA</dt>
+              <dd class="sm:col-span-2 text-sm text-ink">Selenium · Excel · Pruebas funcionales</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="reveal py-16 sm:py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="font-mono text-xs text-lilac neon-sub tracking-widest uppercase mb-2">Contacto</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-2 neon-title-lilac">Conversemos</h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
+          <a
+            href="mailto:carlarosso92@gmail.com"
+            class="btn-lilac px-4 py-2.5 rounded inline-flex items-center gap-1.5"
+          >
+            <span>carlarosso92@gmail.com</span>
+            <span class="text-lilacLight">↗</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/carlarosso92/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-ghost px-4 py-2.5 rounded inline-flex items-center gap-1.5"
+          >
+            <span>LinkedIn</span>
+            <span class="text-lilacLight">↗</span>
+          </a>
+          <a href="https://github.com/carlarosso92" target="_blank" rel="noopener noreferrer"
+             class="btn-ghost px-4 py-2.5 rounded inline-flex items-center gap-1.5">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-lilac/15 py-6">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 font-mono text-[11px] text-muted">
+      <span>© Carla Rosso</span>
+      <a href="#inicio" class="hover:text-lilacLight transition-colors">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- Modal: Informe interactivo Canasta básica -->
+  <dialog id="canastaDialog" class="editorial-dialog">
+    <div class="p-5 sm:p-6 border-b border-lilac/20 flex items-start justify-between gap-4">
+      <div>
+        <p class="font-mono text-[11px] text-neonCyan uppercase tracking-wider mb-1">
+          INFORME AUTOMATIZADO · 08 DIC 2024 · CLP
+        </p>
+        <h3 class="text-xl font-bold text-ink">Canasta básica — Comparativa de precios</h3>
+        <p class="text-xs text-muted mt-1">
+          Recolección con Selenium, consolidación en SQL Server y entrega en Excel por correo.
+        </p>
+      </div>
+      <button
+        id="closeCanastaModalBtn"
+        type="button"
+        aria-label="Cerrar"
+        title="Cerrar (Esc)"
+        class="btn-close-neon"
+      >
+        ✕
+      </button>
+    </div>
+
+    <div class="p-5 sm:p-6 space-y-5">
+      <div class="flex flex-wrap items-center gap-2 font-mono text-xs" id="modalFilters"></div>
+      <div id="modalBars" class="bg-obsidian border border-lilac/20 rounded p-4 space-y-4"></div>
+
+      <div class="overflow-x-auto border border-lilac/20 rounded">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead class="bg-obsidian font-mono text-[11px] text-muted uppercase">
+            <tr class="border-b border-lilac/15">
+              <th class="py-2.5 px-4">Producto</th>
+              <th class="py-2.5 px-4 text-right">Mínimo</th>
+              <th class="py-2.5 px-4 text-right">Promedio</th>
+              <th class="py-2.5 px-4 text-right">Máximo</th>
+            </tr>
+          </thead>
+          <tbody id="modalTableBody" class="divide-y divide-lilac/10 tabular"></tbody>
+        </table>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Modal: Galería y documentación de proyectos -->
+  <dialog id="projectDialog" class="editorial-dialog">
+    <div class="p-5 sm:p-6 border-b border-lilac/20 flex items-start justify-between gap-4">
+      <div>
+        <p id="projModalMeta" class="font-mono text-[11px] text-neonCyan uppercase tracking-wider mb-1"></p>
+        <h3 id="projModalTitle" class="text-xl font-bold text-ink"></h3>
+      </div>
+      <button
+        id="closeProjectModalBtn"
+        type="button"
+        aria-label="Cerrar"
+        title="Cerrar (Esc)"
+        class="btn-close-neon"
+      >
+        ✕
+      </button>
+    </div>
+    <div id="projModalBody" class="p-5 sm:p-6 space-y-5 text-sm text-muted leading-relaxed"></div>
+  </dialog>
+
+  <dialog id="visor" aria-labelledby="vista-titulo">
+    <header>
+      <div><small id="vista-indice"></small><h3 id="vista-titulo" aria-live="polite"></h3></div>
+      <button type="button" id="vista-cerrar" aria-label="Cerrar ampliación">✕</button>
+    </header>
+    <div id="lienzo"><img draggable="false" alt=""></div>
+    <div class="controles">
+      <button type="button" id="anterior" aria-label="Captura anterior">←</button>
+      <div>
+        <button type="button" id="alejar" aria-label="Alejar">−</button>
+        <output id="escala"></output>
+        <button type="button" id="acercar" aria-label="Acercar">+</button>
+        <button type="button" id="ajustar">Ajustar</button>
+      </div>
+      <button type="button" id="siguiente" aria-label="Captura siguiente">→</button>
+    </div>
+  </dialog>
+
+  <!-- Datos compartidos y comportamiento por sección. -->
+  <script src="js/datos/proyectos.js"></script>
+  <script src="js/datos/precios.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/queryquest.js"></script>
+  <script src="js/canasta.js"></script>
+  <script src="js/galeria.js"></script>
+  <script src="js/visor.js"></script>
+  <script src="js/constelaciones.js"></script>
+</body>
+</html>
+

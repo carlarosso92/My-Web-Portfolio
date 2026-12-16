@@ -1,0 +1,320 @@
+const projectDetails = {
+  "queryquest": {
+    "meta": "01 / 08 · EDUCACIÓN INTERACTIVA",
+    "title": "QueryQuest",
+    "summary": "Aventura educativa desarrollada junto a Felipe Cid para practicar SQL en 30 misiones distribuidas en tres regiones. El estudiante escribe consultas, revisa su historial de intentos y recibe retroalimentación inmediata hasta obtener una constancia de finalización. Incluye un panel docente para seguir el avance del curso y revisar las soluciones de cada estudiante.",
+    "stack": [
+      "JavaScript",
+      "PHP",
+      "MariaDB",
+      "CSS"
+    ],
+    "cover": 0,
+    "screens": [
+      {
+        "label": "Campamento",
+        "src": "assets/queryquest/query-0.webp"
+      },
+      {
+        "label": "Mapa de las tres regiones",
+        "src": "assets/queryquest/query-1.webp"
+      },
+      {
+        "label": "Selección de misiones",
+        "src": "assets/queryquest/query-2.webp"
+      },
+      {
+        "label": "Editor SQL · Misión 30",
+        "src": "assets/queryquest/query-3.webp"
+      },
+      {
+        "label": "Historial de intentos",
+        "src": "assets/queryquest/query-4.webp"
+      },
+      {
+        "label": "Panel docente",
+        "src": "assets/queryquest/query-5.webp"
+      },
+      {
+        "label": "Constancia de finalización",
+        "src": "assets/queryquest/query-6.webp"
+      },
+      {
+        "label": "Vista móvil",
+        "src": "assets/queryquest/query-7.webp"
+      },
+      {
+        "label": "Inicio de sesión",
+        "src": "assets/queryquest/query-8.webp"
+      },
+      {
+        "label": "Selección de personaje",
+        "src": "assets/queryquest/query-9.webp"
+      },
+      {
+        "label": "Bienvenida de Mara",
+        "src": "assets/queryquest/query-10.webp"
+      },
+      {
+        "label": "Logros regionales",
+        "src": "assets/queryquest/query-11.webp"
+      },
+      {
+        "label": "Aventura completada",
+        "src": "assets/queryquest/query-12.webp"
+      }
+    ]
+  },
+  "mum": {
+    "meta": "02 / 08 · ANÁLISIS Y QA",
+    "title": "MUM · Museo Urbano del Mayaca",
+    "summary": "El Museo Urbano del Mayaca permite explorar la biodiversidad y los ocho sectores del humedal entre Quillota y La Cruz. Las capturas corresponden al entorno de QA del proyecto colaborativo de AIEP Valparaíso, consultado el 15 de diciembre de 2026.",
+    "stack": [
+      "Análisis de requisitos",
+      "MySQL",
+      "SQL",
+      "Playwright",
+      "Postman"
+    ],
+    "cover": 0,
+    "screens": [
+      {
+        "src": "assets/mum/mum-0.webp",
+        "label": "Catálogo de aves"
+      },
+      {
+        "src": "assets/mum/mum-1.webp",
+        "label": "Mapa interactivo"
+      },
+      {
+        "src": "assets/mum/mum-2.webp",
+        "label": "Biodiversidad"
+      },
+      {
+        "src": "assets/mum/mum-3.webp",
+        "label": "Galería"
+      },
+      {
+        "src": "assets/mum/mum-4.webp",
+        "label": "Lugares en móvil"
+      }
+    ],
+    "sections": [
+      [
+        "Mi aporte por etapas",
+        "Me encargué del análisis de requisitos y del rediseño de la base de datos. Luego trabajé en el equipo de QA.",
+        [
+          [
+            "01 · Requisitos, actores y alcance",
+            "Identifiqué a los actores y sus roles, analicé los procesos y definí qué funciones incluiría la primera versión. Redacté la especificación de requisitos y las reglas de negocio."
+          ],
+          [
+            "02 · Modelación y base de datos",
+            "Revisé el diseño inicial y rehíce la base de datos en MySQL. Elaboré el modelo entidad-relación (MER) y sus diagramas por área para explicar cómo se relacionan los lugares, las especies, sus fuentes y el material multimedia."
+          ],
+          [
+            "03 · Pruebas y seguimiento",
+            "Participé en el diseño de un plan de 32 casos. Ejecuté pruebas manuales y automatizadas con Playwright y documenté los resultados para que el equipo pudiera reproducir las incidencias."
+          ]
+        ]
+      ],
+      [
+        "Evidencias QA",
+        "Como parte del equipo de QA, preparé casos de prueba y reuní evidencias de la navegación en escritorio y móvil. Registré por separado las pruebas de API con Postman. Las capturas actuales permiten comparar el mapa en escritorio y móvil y recorrer las fichas de biodiversidad."
+      ],
+      [
+        "Documentación",
+        "Redacté tres documentos de análisis en su versión 1.5. Describen los requisitos y el alcance, los actores y procesos, y las reglas de negocio. Para el modelo de datos v3 elaboré un diagrama general y vistas por área. El informe SQL documenta 16 vistas. En QA, el plan v3.2 vincula cada caso con sus evidencias."
+      ]
+    ]
+  },
+  "canasta": {
+    "meta": "03 / 08 · AUTOMATIZACIÓN",
+    "title": "Canasta básica",
+    "summary": "Automatización de consulta de precios a partir de una lista de compras. Python y Selenium buscan los productos y filtran coincidencias por descripción; SQL Server almacena marca, descripción y precio para calcular mínimos, promedios y máximos; finalmente, el script genera el libro de Excel y lo envía por correo.",
+    "stack": [
+      "Python",
+      "Selenium",
+      "SQL Server",
+      "Excel"
+    ],
+    "cover": 0,
+    "screens": [
+      {
+        "label": "Lista de compras",
+        "src": "assets/canasta-basica/precios-0.webp"
+      },
+      {
+        "label": "Precios recolectados",
+        "src": "assets/canasta-basica/precios-1.webp"
+      },
+      {
+        "label": "Resumen en Excel",
+        "src": "assets/canasta-basica/precios-2.webp"
+      }
+    ]
+  },
+  "cineteca": {
+    "meta": "04 / 08 · APLICACIÓN WEB",
+    "title": "CinetecaWeb",
+    "summary": "Evolución web de la aplicación de escritorio, construida en Python y Flask con persistencia en SQLite. Permite explorar el catálogo y leer reseñas como visitante; las cuentas registradas pueden organizar favoritas, vistas y pendientes, además de publicar y editar sus propias reseñas. Incorpora un panel de administración para gestionar películas, afiches, géneros, dirección y reparto. Collage de acceso por Carla Rosso; lentes y personaje de popcorn por Felipe Cid.",
+    "stack": [
+      "Python",
+      "Flask",
+      "SQLite",
+      "JavaScript"
+    ],
+    "cover": 0,
+    "screens": [
+      {
+        "label": "Catálogo principal",
+        "src": "assets/cineteca/cine-0.webp"
+      },
+      {
+        "label": "Ficha y reseñas",
+        "src": "assets/cineteca/cine-1.webp"
+      },
+      {
+        "label": "Perfil y listas",
+        "src": "assets/cineteca/cine-2.webp"
+      },
+      {
+        "label": "Panel de administración",
+        "src": "assets/cineteca/cine-3.webp"
+      },
+      {
+        "label": "Acceso",
+        "src": "assets/cineteca/cine-4.webp"
+      },
+      {
+        "label": "Vista móvil",
+        "src": "assets/cineteca/cine-5.webp"
+      }
+    ]
+  },
+  "siglo": {
+    "meta": "05 / 08 · GESTIÓN WEB",
+    "title": "Restaurante Siglo XXI",
+    "summary": "Sistema de gestión para restaurantes con vistas diferenciadas según rol. El cliente arma su pedido desde la carta digital y cocina lo recibe en tiempo real; administración gestiona usuarios, mesas y productos; bodega controla stock, ingredientes, recetas y pedidos a proveedores; y finanzas resume los movimientos del negocio.",
+    "stack": [
+      "PHP",
+      "MySQL",
+      "CSS"
+    ],
+    "cover": 1,
+    "screens": [
+      {
+        "label": "Acceso",
+        "src": "assets/restaurante-siglo-xxi/siglo-0.webp"
+      },
+      {
+        "label": "Carta digital",
+        "src": "assets/restaurante-siglo-xxi/siglo-1.webp"
+      },
+      {
+        "label": "Monitor de cocina",
+        "src": "assets/restaurante-siglo-xxi/siglo-2.webp"
+      },
+      {
+        "label": "Pedidos a proveedores",
+        "src": "assets/restaurante-siglo-xxi/siglo-3.webp"
+      },
+      {
+        "label": "Resumen financiero",
+        "src": "assets/restaurante-siglo-xxi/siglo-4.webp"
+      },
+      {
+        "label": "Vista móvil",
+        "src": "assets/restaurante-siglo-xxi/siglo-5.webp"
+      }
+    ]
+  },
+  "perico": {
+    "meta": "06 / 08 · COMERCIO WEB",
+    "title": "Don Perico",
+    "summary": "Aplicación web que separa el catálogo orientado a clientes de las vistas internas de administración y empleados. Las capturas corresponden al diseño documentado en el informe del proyecto.",
+    "stack": [
+      "PHP",
+      "MySQL",
+      "JavaScript"
+    ],
+    "cover": 0,
+    "screens": [
+      {
+        "label": "Inicio",
+        "src": "assets/don-perico/perico-0.webp"
+      },
+      {
+        "label": "Productos",
+        "src": "assets/don-perico/perico-1.webp"
+      },
+      {
+        "label": "Administración",
+        "src": "assets/don-perico/perico-2.webp"
+      },
+      {
+        "label": "Empleados",
+        "src": "assets/don-perico/perico-3.webp"
+      }
+    ]
+  },
+  "vet": {
+    "meta": "07 / 08 · GESTIÓN CLÍNICA",
+    "title": "SistemaVet",
+    "summary": "Plataforma interna donde cada área de la clínica dispone de su propio espacio de trabajo, ingresando desde una pantalla de acceso común para gestionar las tareas correspondientes.",
+    "stack": [
+      "PHP",
+      "MySQL",
+      "CSS"
+    ],
+    "cover": 0,
+    "screens": [
+      {
+        "label": "Acceso de empleados",
+        "src": "assets/sistemavet/vet-0.webp"
+      }
+    ]
+  },
+  "cesfam": {
+    "meta": "08 / 08 · INTELIGENCIA DE NEGOCIOS",
+    "title": "Gestión inteligente CESFAM",
+    "summary": "Junto a Felipe Cid desarrollé un panel para analizar la gestión de un centro de salud familiar con datos simulados. Los filtros permiten comparar áreas y meses, revisar inasistencias y tiempos de espera e identificar insumos bajo el nivel mínimo. La vista de seguimiento reúne las situaciones que requieren atención y las acciones sugeridas.",
+    "stack": [
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "Canvas"
+    ],
+    "cover": 0,
+    "screens": [
+      {
+        "label": "Resumen",
+        "src": "assets/cesfam/cesfam-0.webp"
+      },
+      {
+        "label": "Seguimiento",
+        "src": "assets/cesfam/cesfam-1.webp"
+      },
+      {
+        "label": "Atenciones",
+        "src": "assets/cesfam/cesfam-2.webp"
+      },
+      {
+        "label": "Insumos",
+        "src": "assets/cesfam/cesfam-3.webp"
+      },
+      {
+        "label": "Situaciones",
+        "src": "assets/cesfam/cesfam-4.webp"
+      },
+      {
+        "label": "Acceso",
+        "src": "assets/cesfam/cesfam-5.webp"
+      },
+      {
+        "label": "Vista móvil",
+        "src": "assets/cesfam/cesfam-6.webp"
+      }
+    ]
+  }
+};
