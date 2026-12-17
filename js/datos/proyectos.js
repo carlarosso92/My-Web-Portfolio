@@ -216,7 +216,7 @@ const projectDetails = {
   "siglo": {
     "meta": "04 / 08 · GESTIÓN WEB",
     "title": "Restaurante Siglo XXI",
-    "summary": "Solución web diseñada para ordenar la operación diaria de un restaurante y evitar quiebres de inventario o confusiones entre mesas y cocina. Los clientes eligen desde una carta digital; cocina recibe los pedidos en orden de llegada y, al marcar un plato listo, se descuentan automáticamente los ingredientes de bodega según su receta. También centraliza reposiciones a proveedores, gestión del equipo y el balance de ingresos, gastos y utilidades del negocio.",
+    "summary": "Solución web diseñada para ordenar la operación diaria de un restaurante, donde cada encargado accede únicamente a las pantallas que le corresponden según su rol (Cliente en mesa, Cocina, Bodega, Finanzas y Administración) y cuenta con un Centro de Ayuda integrado. Los clientes eligen desde una carta digital con filtros y comanda; cocina recibe los pedidos por orden de llegada y, al preparar un plato, se descuentan automáticamente los ingredientes de bodega según su receta en gramos, ml o unidades. También centraliza reposiciones a proveedores, control visual de mesas y el balance financiero del negocio.",
     "stack": [
       "Laravel",
       "PHP",
@@ -227,43 +227,53 @@ const projectDetails = {
     "screens": [
       {
         "label": "Carta y Pedido",
-        "caption": "Carta digital · Filtros por categoría, selección de mesa y resumen de comanda listo para enviar a cocina",
-        "src": "assets/restaurante-siglo-xxi/rest-carta.png?v=20261217"
+        "caption": "Carta digital (Rol Cliente) · Filtros por categoría, selección de mesa y resumen de comanda listo para enviar a cocina",
+        "src": "assets/restaurante-siglo-xxi/rest-carta.png?v=20261217v2"
+      },
+      {
+        "label": "Acceso por Roles",
+        "caption": "Acceso restringido por rol · Cada encargado ingresa directamente a su área sin distracciones, con acceso al Centro de Ayuda",
+        "src": "assets/restaurante-siglo-xxi/rest-login.png?v=20261217v2"
       },
       {
         "label": "Cocina",
-        "caption": "Monitor de cocina · Cola FIFO en vivo con preparación, despacho e historial de pedidos",
-        "src": "assets/restaurante-siglo-xxi/rest-cocina.png?v=20261217"
+        "caption": "Monitor de cocina (Rol Chef) · Cola FIFO en vivo con preparación, despacho e historial de pedidos",
+        "src": "assets/restaurante-siglo-xxi/rest-cocina.png?v=20261217v2"
       },
       {
         "label": "Salón y Mesas",
-        "caption": "Control de salón · Indicadores operativos en tiempo real, estado de cada mesa y navegación unificada",
-        "src": "assets/restaurante-siglo-xxi/rest-mesas.png?v=20261217"
+        "caption": "Control de salón (Rol Admin) · Indicadores en tiempo real y tarjetas de mesas diferenciadas por color según disponibilidad",
+        "src": "assets/restaurante-siglo-xxi/rest-mesas.png?v=20261217v2"
       },
       {
         "label": "Gestión de Carta",
-        "caption": "Administración de platos · Catálogo visual con fotografía, categoría, precio y edición rápida",
-        "src": "assets/restaurante-siglo-xxi/rest-productos.png?v=20261217"
+        "caption": "Administración de platos · Catálogo completo con fotografía, buscador y creación en ventana emergente con carga de imagen",
+        "src": "assets/restaurante-siglo-xxi/rest-productos.png?v=20261217v2"
       },
       {
         "label": "Bodega",
-        "caption": "Bodega e inventario · Indicadores de stock con barras de nivel y alertas automáticas bajo el mínimo",
-        "src": "assets/restaurante-siglo-xxi/rest-bodega.png?v=20261217"
+        "caption": "Bodega e inventario (Rol Bodega) · Indicadores de stock con barras de nivel y alertas automáticas bajo el mínimo",
+        "src": "assets/restaurante-siglo-xxi/rest-bodega.png?v=20261217v2"
       },
       {
         "label": "Recetas",
-        "caption": "Gestión de recetas · Ingredientes y cantidades vinculadas a cada plato para el descuento automático",
-        "src": "assets/restaurante-siglo-xxi/rest-recetas.png?v=20261217"
+        "caption": "Gestión de recetas · Ingredientes por plato expresados en gramos, ml o unidades con descuento automático en cocina",
+        "src": "assets/restaurante-siglo-xxi/rest-recetas.png?v=20261217v2"
       },
       {
         "label": "Proveedores",
-        "caption": "Pedidos a proveedores · Calculadora de abastecimiento sugerido y reposición automática al recibir",
-        "src": "assets/restaurante-siglo-xxi/rest-proveedores.png?v=20261217"
+        "caption": "Pedidos a proveedores · Calculadora de abastecimiento sugerido, creación en modal y recepción directa al stock",
+        "src": "assets/restaurante-siglo-xxi/rest-proveedores.png?v=20261217v2"
       },
       {
         "label": "Finanzas",
-        "caption": "Resumen financiero · Utilidad diaria, mensual e histórica, balance visual de ingresos vs. egresos y detalle",
-        "src": "assets/restaurante-siglo-xxi/rest-finanzas.png?v=20261217"
+        "caption": "Resumen financiero (Rol Finanzas) · Utilidad diaria, mensual e histórica, balance visual de ingresos vs. egresos y detalle",
+        "src": "assets/restaurante-siglo-xxi/rest-finanzas.png?v=20261217v2"
+      },
+      {
+        "label": "Centro de Ayuda",
+        "caption": "Centro de Ayuda integrado · Guía rápida por rol para que cada usuario del restaurante sepa cómo operar su módulo",
+        "src": "assets/restaurante-siglo-xxi/rest-ayuda.png?v=20261217v2"
       }
     ]
   },

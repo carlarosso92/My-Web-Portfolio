@@ -290,10 +290,10 @@
           </button>
           <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
             <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 0)">Carta</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 1)">Cocina</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 2)">Mesas</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 4)">Bodega</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 7)">Finanzas</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 1)">Roles</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 2)">Cocina</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 3)">Mesas</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 9)">Ayuda</button>
           </div>
           <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
             <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">Laravel</span>
@@ -621,7 +621,11 @@
 
   <dialog id="visor" aria-labelledby="vista-titulo">
     <header>
-      <div><small id="vista-indice"></small><h3 id="vista-titulo" aria-live="polite"></h3></div>
+      <div>
+        <small id="vista-indice"></small>
+        <h3 id="vista-titulo" aria-live="polite"></h3>
+        <p id="vista-descripcion" class="text-xs text-muted mt-0.5 leading-snug"></p>
+      </div>
       <button type="button" id="vista-cerrar" aria-label="Cerrar ampliación">✕</button>
     </header>
     <div id="lienzo"><img draggable="false" alt=""></div>
@@ -638,13 +642,13 @@
   </dialog>
 
   <!-- Datos compartidos y comportamiento por sección. -->
-  <script src="js/datos/proyectos.js?v=10"></script>
+  <script src="js/datos/proyectos.js?v=11"></script>
   <script src="js/datos/precios.js"></script>
   <script src="js/navegacion.js"></script>
   <script src="js/queryquest.js?v=2"></script>
   <script src="js/canasta.js?v=4"></script>
   <script src="js/galeria.js?v=4"></script>
-  <script src="js/visor.js"></script>
+  <script src="js/visor.js?v=2"></script>
   <script src="js/constelaciones.js"></script>
 </body>
 </html>

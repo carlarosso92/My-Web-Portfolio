@@ -41,6 +41,8 @@
     const screen = project.screens[index];
     el('vista-titulo').textContent = project.title + ' · ' + screen.label;
     el('vista-indice').textContent = 'CAPTURA ' + (index + 1) + ' / ' + count;
+    const desc = el('vista-descripcion');
+    if (desc) desc.textContent = screen.caption || '';
     el('anterior').disabled = el('siguiente').disabled = count === 1;
     zoom = 1;
     x = y = 0;
