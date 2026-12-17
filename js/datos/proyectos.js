@@ -276,47 +276,47 @@ const projectDetails = {
       {
         "label": "Inicio",
         "caption": "Tienda · Portada con banner promocional, buscador integrado y navegación por categorías",
-        "src": "assets/don-perico/dp-01-inicio.png"
+        "src": "assets/don-perico/dp-01-inicio.png?v=20261217"
       },
       {
         "label": "Ofertas",
         "caption": "Sección de ofertas · Descuentos activos con precio tachado, precio oferta y etiquetas de porcentaje",
-        "src": "assets/don-perico/dp-ofertas.png"
+        "src": "assets/don-perico/dp-ofertas.png?v=20261217"
       },
       {
         "label": "Carrito",
         "caption": "Carrito lateral · Selección de productos, controles de cantidad y total estimado para reservar",
-        "src": "assets/don-perico/dp-02-carrito.png"
+        "src": "assets/don-perico/dp-02-carrito.png?v=20261217"
       },
       {
         "label": "Perfil Cliente",
         "caption": "Perfil del cliente · Datos personales editables en ventana emergente e historial de reservas activas",
-        "src": "assets/don-perico/dp-perfil-cliente.png"
+        "src": "assets/don-perico/dp-perfil-cliente.png?v=20261217"
       },
       {
         "label": "Ticket Reserva",
         "caption": "Ticket de reserva · El cliente recibe este ticket con su código de retiro y se envía automáticamente a su correo electrónico",
-        "src": "assets/don-perico/dp-05-comprobante-reserva.png"
+        "src": "assets/don-perico/dp-05-comprobante-reserva.png?v=20261217"
       },
       {
         "label": "Panel Admin",
         "caption": "Panel de administrador · Indicadores en vivo (reservas, inventario, alertas de stock y ofertas) y acceso a los 10 módulos",
-        "src": "assets/don-perico/dp-03-admin.png"
+        "src": "assets/don-perico/dp-03-admin.png?v=20261217"
       },
       {
         "label": "Preparar Reserva",
         "caption": "Armado de pedidos · Pantalla emergente interactiva con lista de verificación, barra de progreso y entrega",
-        "src": "assets/don-perico/dp-04-preparar-reserva.png"
+        "src": "assets/don-perico/dp-04-preparar-reserva.png?v=20261217"
       },
       {
         "label": "Punto de Venta",
         "caption": "Caja / POS · Buscador rápido, alertas de stock, descuentos aplicados automáticamente y carrito en caja",
-        "src": "assets/don-perico/dp-06-ventas.png"
+        "src": "assets/don-perico/dp-06-ventas.png?v=20261217"
       },
       {
         "label": "Agregar Productos",
         "caption": "Ingreso de inventario · Alta de múltiples productos vinculados a proveedor, factura y categoría",
-        "src": "assets/don-perico/dp-07-agregar-producto.png"
+        "src": "assets/don-perico/dp-07-agregar-producto.png?v=20261217"
       },
       {
         "label": "Boleta PDF",
@@ -340,27 +340,27 @@ const projectDetails = {
       {
         "label": "Panel",
         "caption": "Panel de administración · Indicadores clínicos, accesos por área y gestión de usuarios por rol",
-        "src": "assets/sistemavet/vet-panel.png"
+        "src": "assets/sistemavet/vet-panel.png?v=20261217"
       },
       {
         "label": "Consulta",
         "caption": "Consulta veterinaria · Ficha del paciente, agenda de citas e historial clínico integrado",
-        "src": "assets/sistemavet/vet-consulta.png"
+        "src": "assets/sistemavet/vet-consulta.png?v=20261217"
       },
       {
         "label": "Farmacia",
         "caption": "Farmacia veterinaria · Dispensación de recetas con descuento de stock y alertas de reposición",
-        "src": "assets/sistemavet/vet-farmacia.png"
+        "src": "assets/sistemavet/vet-farmacia.png?v=20261217"
       },
       {
         "label": "Laboratorio",
         "caption": "Laboratorio · Órdenes de exámenes, programación de muestras y carga de resultados",
-        "src": "assets/sistemavet/vet-laboratorio.png"
+        "src": "assets/sistemavet/vet-laboratorio.png?v=20261217"
       },
       {
         "label": "Acceso",
         "caption": "Acceso de personal · Login split-screen con identidad clínica y control de roles",
-        "src": "assets/sistemavet/vet-login.png"
+        "src": "assets/sistemavet/vet-login.png?v=20261217"
       }
     ]
   },
@@ -379,22 +379,22 @@ const projectDetails = {
       {
         "label": "Resumen",
         "caption": "Resumen ejecutivo · Indicadores generales de atenciones, esperas y cumplimiento por área",
-        "src": "assets/cesfam/cesfam-resumen.png"
+        "src": "assets/cesfam/cesfam-resumen.png?v=20261217"
       },
       {
         "label": "Seguimiento",
         "caption": "Seguimiento operativo · Quiebres de stock, comparativa mensual y alertas priorizadas",
-        "src": "assets/cesfam/cesfam-seguimiento.png"
+        "src": "assets/cesfam/cesfam-seguimiento.png?v=20261217"
       },
       {
         "label": "Centro de Datos",
         "caption": "Centro de Gestión de Datos · Vista por pestañas (Insumos, Atenciones y Situaciones) con barras de stock, alertas automáticas y editor lateral en vivo",
-        "src": "assets/cesfam/cesfam-insumos.png"
+        "src": "assets/cesfam/cesfam-insumos.png?v=20261217"
       },
       {
         "label": "Acceso",
         "caption": "Acceso · Pantalla de inicio de sesión del panel operativo",
-        "src": "assets/cesfam/cesfam-acceso.png"
+        "src": "assets/cesfam/cesfam-acceso.png?v=20261217"
       }
     ]
   }
