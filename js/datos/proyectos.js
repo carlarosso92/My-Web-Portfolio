@@ -13,50 +13,62 @@ const projectDetails = {
     "screens": [
       {
         "label": "Campamento",
+        "caption": "Campamento · Hub principal del estudiante con acceso al mapa, avance y perfil",
         "src": "assets/queryquest/query-0.webp"
       },
       {
-        "label": "Mapa de las tres regiones",
+        "label": "Mapa",
+        "caption": "Mapa de regiones · Recorrido visual por las tres regiones y progreso desbloqueado",
         "src": "assets/queryquest/query-1.webp"
       },
       {
-        "label": "Selección de misiones",
+        "label": "Misiones",
+        "caption": "Selección de misiones · Listado de desafíos SQL disponibles y estado de avance",
         "src": "assets/queryquest/query-2.webp"
       },
       {
-        "label": "Editor SQL · Misión 30",
+        "label": "Editor SQL",
+        "caption": "Editor SQL · Resolución de la misión 30 con ejecución de consultas y feedback inmediato",
         "src": "assets/queryquest/query-3.webp"
       },
       {
-        "label": "Historial de intentos",
+        "label": "Historial",
+        "caption": "Historial de intentos · Registro de consultas enviadas y resultados obtenidos por misión",
         "src": "assets/queryquest/query-4.webp"
       },
       {
-        "label": "Panel docente",
+        "label": "Docente",
+        "caption": "Panel docente · Seguimiento del avance del curso y revisión de soluciones por estudiante",
         "src": "assets/queryquest/query-5.webp"
       },
       {
-        "label": "Constancia de finalización",
+        "label": "Constancia",
+        "caption": "Constancia · Certificado descargable emitido al completar las 30 misiones",
         "src": "assets/queryquest/query-6.webp"
       },
       {
-        "label": "Inicio de sesión",
+        "label": "Acceso",
+        "caption": "Inicio de sesión · Acceso de estudiantes y docentes con credenciales registradas",
         "src": "assets/queryquest/query-8.webp"
       },
       {
-        "label": "Selección de personaje",
+        "label": "Personaje",
+        "caption": "Selección de personaje · Personalización del avatar al comenzar la aventura",
         "src": "assets/queryquest/query-9.webp"
       },
       {
-        "label": "Bienvenida de Mara",
+        "label": "Bienvenida",
+        "caption": "Bienvenida de Mara · Introducción guiada a la historia y dinámica del juego",
         "src": "assets/queryquest/query-10.webp"
       },
       {
-        "label": "Logros regionales",
+        "label": "Logros",
+        "caption": "Logros regionales · Insignias desbloqueadas al superar cada etapa de SQL",
         "src": "assets/queryquest/query-11.webp"
       },
       {
-        "label": "Aventura completada",
+        "label": "Final",
+        "caption": "Aventura completada · Pantalla de cierre y resumen final del recorrido",
         "src": "assets/queryquest/query-12.webp"
       }
     ]
@@ -80,23 +92,28 @@ const projectDetails = {
     "screens": [
       {
         "src": "assets/mum/mum-0.webp",
-        "label": "Catálogo de aves"
+        "label": "Aves",
+        "caption": "Catálogo de aves · Fichas de especies registradas en el humedal Mayaca (entorno QA)"
       },
       {
         "src": "assets/mum/mum-1.webp",
-        "label": "Mapa interactivo"
+        "label": "Mapa",
+        "caption": "Mapa interactivo · Exploración geográfica de los ocho sectores entre Quillota y La Cruz"
       },
       {
         "src": "assets/mum/mum-2.webp",
-        "label": "Biodiversidad"
+        "label": "Biodiversidad",
+        "caption": "Biodiversidad · Clasificación de flora y fauna local con información y fuentes"
       },
       {
         "src": "assets/mum/mum-3.webp",
-        "label": "Galería"
+        "label": "Galería",
+        "caption": "Galería multimedia · Registro fotográfico del humedal y sus especies"
       },
       {
         "src": "assets/mum/mum-4.webp",
-        "label": "Lugares en móvil"
+        "label": "Móvil",
+        "caption": "Vista móvil · Validación QA de lugares y navegación responsiva en teléfono"
       }
     ],
     "sections": [
@@ -141,15 +158,18 @@ const projectDetails = {
     "cover": 0,
     "screens": [
       {
-        "label": "Lista de compras",
+        "label": "Lista",
+        "caption": "Lista de compras · Archivo de entrada con los productos a consultar automáticamente",
         "src": "assets/canasta-basica/precios-0.webp"
       },
       {
-        "label": "Precios recolectados",
+        "label": "Recolección",
+        "caption": "Precios recolectados · Scraping con Selenium y registro filtrado en SQL Server",
         "src": "assets/canasta-basica/precios-1.webp"
       },
       {
-        "label": "Resumen en Excel",
+        "label": "Excel",
+        "caption": "Resumen en Excel · Reporte con mínimos, promedios y máximos enviado por correo",
         "src": "assets/canasta-basica/precios-2.webp"
       }
     ]
@@ -167,27 +187,33 @@ const projectDetails = {
     "cover": 0,
     "screens": [
       {
-        "label": "Catálogo principal",
+        "label": "Catálogo",
+        "caption": "Catálogo principal · Exploración de películas con filtros por género y acceso a fichas",
         "src": "assets/cineteca/cine-0.webp"
       },
       {
-        "label": "Ficha y reseñas",
+        "label": "Reseñas",
+        "caption": "Ficha y reseñas · Detalle de película, reparto y publicación o edición de reseñas",
         "src": "assets/cineteca/cine-1.webp"
       },
       {
-        "label": "Perfil y listas",
+        "label": "Perfil",
+        "caption": "Perfil y listas · Organización personal de películas favoritas, vistas y pendientes",
         "src": "assets/cineteca/cine-2.webp"
       },
       {
-        "label": "Panel de administración",
+        "label": "Admin",
+        "caption": "Panel de administración · Gestión de películas, afiches, géneros, dirección y reparto",
         "src": "assets/cineteca/cine-3.webp"
       },
       {
         "label": "Acceso",
+        "caption": "Acceso · Inicio de sesión y registro con collage ilustrado por Carla Rosso",
         "src": "assets/cineteca/cine-4.webp"
       },
       {
-        "label": "Vista móvil",
+        "label": "Móvil",
+        "caption": "Vista móvil · Adaptación responsiva del catálogo y reseñas en pantalla pequeña",
         "src": "assets/cineteca/cine-5.webp"
       }
     ]

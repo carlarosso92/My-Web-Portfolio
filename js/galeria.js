@@ -69,6 +69,8 @@ function renderProjectGallery(key, activeIndex = 0) {
   projModalBody.innerHTML = `
     <div class="project-modal-grid">
       <div class="space-y-3">
+        <p class="modal-screen-caption font-mono text-xs text-lilacLight" aria-live="polite">${currentScreen.caption || currentScreen.label}</p>
+
         <button type="button" class="ampliar" data-index="${activeIndex}" aria-label="Ampliar ${currentScreen.label}">
           <img src="${currentScreen.src}" alt="${data.title} — ${currentScreen.label}" />
           <span>⤢ Ampliar</span>
@@ -95,8 +97,6 @@ function renderProjectGallery(key, activeIndex = 0) {
             `
             : ''
         }
-
-        <p class="caption font-mono text-xs text-lilacLight" aria-live="polite">${currentScreen.caption || currentScreen.label}</p>
       </div>
 
       <div class="space-y-4">

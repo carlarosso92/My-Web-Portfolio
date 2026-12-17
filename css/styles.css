@@ -228,3 +228,12 @@ dialog.editorial-dialog#projectDialog {max-width:1120px}
   .editorial-dialog .row {flex-wrap:wrap}
   .area {padding:8px}
 }
+
+
+.modal-screen-caption {
+  padding: 0.55rem 0.85rem;
+  border-left: 2px solid #22d3ee;
+  border-radius: 0.4rem;
+  background: rgba(15, 23, 42, 0.55);
+  line-height: 1.45;
+}
