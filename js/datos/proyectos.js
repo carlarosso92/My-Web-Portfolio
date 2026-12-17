@@ -263,6 +263,11 @@ const projectDetails = {
         "src": "assets/don-perico/02-catalogo.webp"
       },
       {
+        "label": "Perfil",
+        "caption": "Cliente · Edición de datos personales e historial de reservas activas",
+        "src": "assets/don-perico/13-perfil.webp"
+      },
+      {
         "label": "Empleado",
         "caption": "Panel de empleado · Accesos operativos del cajero a ventas, reservas, devoluciones e inventario",
         "src": "assets/don-perico/03-empleado.webp"
@@ -311,6 +316,11 @@ const projectDetails = {
         "label": "Informes",
         "caption": "Reportes · Exportación de informes en PDF y Excel para ventas, inventario, proveedores y devoluciones",
         "src": "assets/don-perico/12-informes.webp"
+      },
+      {
+        "label": "Ticket PDF",
+        "caption": "Comprobante PDF · Ticket de venta generado dinámicamente con Dompdf, detalle de productos y total",
+        "src": "assets/don-perico/14-ticket-pdf.webp"
       }
     ]
   },
