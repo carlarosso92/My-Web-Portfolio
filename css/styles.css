@@ -218,6 +218,11 @@ html {scroll-padding-top:84px}
 .area:hover,.area:focus-visible {border-color:var(--neonCyan,#2CE6E0)}
 .area span:last-child::after {content:" ↗";color:#C49BFF}
 #projModalBody img {max-height:60vh}
+dialog.editorial-dialog#projectDialog {max-width:1120px}
+.project-modal-grid {display:grid; grid-template-columns:1fr; gap:1.5rem; align-items:start}
+@media(min-width:900px){
+  .project-modal-grid {grid-template-columns:minmax(0, 1.48fr) minmax(0, 1fr); gap:1.75rem}
+}
 @media(max-width:600px){
   #qqPreviewFrame {overflow-wrap:anywhere}
   .editorial-dialog .row {flex-wrap:wrap}

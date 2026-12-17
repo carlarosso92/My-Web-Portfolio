@@ -66,9 +66,13 @@ const projectDetails = {
     ]
   },
   "mum": {
-    "meta": "02 / 08 · ANÁLISIS Y QA",
+    "meta": "02 / 08 · PROYECTO REAL · COLABORATIVO",
     "title": "MUM · Museo Urbano del Mayaca",
     "summary": "El Museo Urbano del Mayaca permite explorar la biodiversidad y los ocho sectores del humedal entre Quillota y La Cruz. Las capturas corresponden al entorno de QA del proyecto colaborativo de AIEP Valparaíso, consultado el 15 de diciembre de 2026.",
+    "externalLink": {
+      "label": "Ver sitio QA ↗",
+      "url": "https://mum-front-qa.pages.dev/"
+    },
     "stack": [
       "Análisis de requisitos",
       "MySQL",
@@ -362,30 +366,37 @@ const projectDetails = {
     "screens": [
       {
         "label": "Resumen",
+        "caption": "Resumen ejecutivo · Indicadores generales de atenciones, esperas y cumplimiento",
         "src": "assets/cesfam/cesfam-0.webp"
       },
       {
         "label": "Seguimiento",
+        "caption": "Seguimiento operativo · Alertas activas y acciones sugeridas por área",
         "src": "assets/cesfam/cesfam-1.webp"
       },
       {
         "label": "Atenciones",
+        "caption": "Atenciones · Evolución mensual, tiempos de espera y tasas de inasistencia",
         "src": "assets/cesfam/cesfam-2.webp"
       },
       {
         "label": "Insumos",
+        "caption": "Insumos · Control de inventario y detección de stock bajo el mínimo",
         "src": "assets/cesfam/cesfam-3.webp"
       },
       {
         "label": "Situaciones",
+        "caption": "Situaciones críticas · Consolidado de incidencias que requieren gestión",
         "src": "assets/cesfam/cesfam-4.webp"
       },
       {
         "label": "Acceso",
+        "caption": "Acceso · Pantalla de inicio de sesión del panel operativo",
         "src": "assets/cesfam/cesfam-5.webp"
       },
       {
-        "label": "Vista móvil",
+        "label": "Móvil",
+        "caption": "Vista móvil · Adaptación responsiva del tablero para consulta en terreno",
         "src": "assets/cesfam/cesfam-6.webp"
       }
     ]
