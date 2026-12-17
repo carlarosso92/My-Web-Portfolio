@@ -274,29 +274,39 @@ const projectDetails = {
     "cover": 0,
     "screens": [
       {
-        "label": "Inicio y Ofertas",
-        "caption": "Tienda · Portada con banner promocional, buscador integrado y sección de ofertas destacadas",
+        "label": "Inicio",
+        "caption": "Tienda · Portada con banner promocional, buscador integrado y navegación por categorías",
         "src": "assets/don-perico/dp-01-inicio.png"
       },
       {
+        "label": "Ofertas",
+        "caption": "Sección de ofertas · Descuentos activos con precio tachado, precio oferta y etiquetas de porcentaje",
+        "src": "assets/don-perico/dp-ofertas.png"
+      },
+      {
         "label": "Carrito",
-        "caption": "Carrito lateral · Gestión de productos seleccionados, controles de cantidad y total para reservar",
+        "caption": "Carrito lateral · Selección de productos, controles de cantidad y total estimado para reservar",
         "src": "assets/don-perico/dp-02-carrito.png"
       },
       {
+        "label": "Perfil Cliente",
+        "caption": "Perfil del cliente · Datos personales editables en ventana emergente e historial de reservas activas",
+        "src": "assets/don-perico/dp-perfil-cliente.png"
+      },
+      {
+        "label": "Ticket Reserva",
+        "caption": "Ticket de reserva · El cliente recibe este ticket con su código de retiro y se envía automáticamente a su correo electrónico",
+        "src": "assets/don-perico/dp-05-comprobante-reserva.png"
+      },
+      {
         "label": "Panel Admin",
-        "caption": "Panel de administrador · KPIs en vivo (reservas, inventario, alertas de stock y ofertas) y acceso a los 10 módulos",
+        "caption": "Panel de administrador · Indicadores en vivo (reservas, inventario, alertas de stock y ofertas) y acceso a los 10 módulos",
         "src": "assets/don-perico/dp-03-admin.png"
       },
       {
         "label": "Preparar Reserva",
-        "caption": "Armado de pedidos · Pantalla emergente interactiva con checklist, barra de progreso y cierre de entrega",
+        "caption": "Armado de pedidos · Pantalla emergente interactiva con lista de verificación, barra de progreso y entrega",
         "src": "assets/don-perico/dp-04-preparar-reserva.png"
-      },
-      {
-        "label": "Comprobante",
-        "caption": "Comprobante de reserva · Ticket imprimible con código de retiro, detalle de productos y total CLP",
-        "src": "assets/don-perico/dp-05-comprobante-reserva.png"
       },
       {
         "label": "Punto de Venta",
@@ -310,7 +320,7 @@ const projectDetails = {
       },
       {
         "label": "Boleta PDF",
-        "caption": "Boleta automática en PDF · Al finalizar una venta se genera automáticamente con Dompdf el comprobante con correlativo, fecha, detalle de ítems, descuentos aplicados y total",
+        "caption": "Boleta automática en PDF · Al finalizar una venta se genera automáticamente el documento con correlativo, fecha, detalle, descuentos aplicados y total",
         "src": "assets/don-perico/14-ticket-pdf.webp"
       }
     ]
@@ -368,7 +378,7 @@ const projectDetails = {
     "screens": [
       {
         "label": "Resumen",
-        "caption": "Resumen ejecutivo · Indicadores generales de atenciones, esperas y cumplimiento",
+        "caption": "Resumen ejecutivo · Indicadores generales de atenciones, esperas y cumplimiento por área",
         "src": "assets/cesfam/cesfam-resumen.png"
       },
       {
@@ -377,19 +387,9 @@ const projectDetails = {
         "src": "assets/cesfam/cesfam-seguimiento.png"
       },
       {
-        "label": "Atenciones",
-        "caption": "Atenciones · Administración de atenciones, tiempos de espera y tasas de inasistencia",
-        "src": "assets/cesfam/cesfam-atenciones.png"
-      },
-      {
-        "label": "Insumos",
-        "caption": "Insumos · Control de inventario y detección de stock bajo el mínimo",
+        "label": "Centro de Datos",
+        "caption": "Centro de Gestión de Datos · Vista por pestañas (Insumos, Atenciones y Situaciones) con barras de stock, alertas automáticas y editor lateral en vivo",
         "src": "assets/cesfam/cesfam-insumos.png"
-      },
-      {
-        "label": "Situaciones",
-        "caption": "Situaciones críticas · Consolidado de incidencias y acciones sugeridas",
-        "src": "assets/cesfam/cesfam-situaciones.png"
       },
       {
         "label": "Acceso",
