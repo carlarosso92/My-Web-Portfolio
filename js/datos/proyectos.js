@@ -226,39 +226,44 @@ const projectDetails = {
     "cover": 0,
     "screens": [
       {
-        "label": "Carta",
-        "caption": "Carta digital · Selección de mesa, carrito en sesión y precios validados en servidor",
-        "src": "assets/restaurante-siglo-xxi/carta.webp"
+        "label": "Carta y Pedido",
+        "caption": "Carta digital · Filtros por categoría, selección de mesa y resumen de comanda listo para enviar a cocina",
+        "src": "assets/restaurante-siglo-xxi/rest-carta.png?v=20261217"
       },
       {
         "label": "Cocina",
-        "caption": "Monitor de cocina · Cola FIFO con descuento automático de stock por receta",
-        "src": "assets/restaurante-siglo-xxi/cocina.webp"
+        "caption": "Monitor de cocina · Cola FIFO en vivo con preparación, despacho e historial de pedidos",
+        "src": "assets/restaurante-siglo-xxi/rest-cocina.png?v=20261217"
+      },
+      {
+        "label": "Salón y Mesas",
+        "caption": "Control de salón · Indicadores operativos en tiempo real, estado de cada mesa y navegación unificada",
+        "src": "assets/restaurante-siglo-xxi/rest-mesas.png?v=20261217"
+      },
+      {
+        "label": "Gestión de Carta",
+        "caption": "Administración de platos · Catálogo visual con fotografía, categoría, precio y edición rápida",
+        "src": "assets/restaurante-siglo-xxi/rest-productos.png?v=20261217"
       },
       {
         "label": "Bodega",
-        "caption": "Bodega e inventario · Control de insumos y alertas de stock bajo el mínimo",
-        "src": "assets/restaurante-siglo-xxi/bodega.webp"
+        "caption": "Bodega e inventario · Indicadores de stock con barras de nivel y alertas automáticas bajo el mínimo",
+        "src": "assets/restaurante-siglo-xxi/rest-bodega.png?v=20261217"
       },
       {
         "label": "Recetas",
-        "caption": "Gestión de recetas · Ingredientes y cantidades vinculadas a cada plato",
-        "src": "assets/restaurante-siglo-xxi/recetas.webp"
+        "caption": "Gestión de recetas · Ingredientes y cantidades vinculadas a cada plato para el descuento automático",
+        "src": "assets/restaurante-siglo-xxi/rest-recetas.png?v=20261217"
       },
       {
         "label": "Proveedores",
-        "caption": "Pedidos a proveedores · Órdenes con ítems y reposición automática al recibir",
-        "src": "assets/restaurante-siglo-xxi/proveedores.webp"
+        "caption": "Pedidos a proveedores · Calculadora de abastecimiento sugerido y reposición automática al recibir",
+        "src": "assets/restaurante-siglo-xxi/rest-proveedores.png?v=20261217"
       },
       {
         "label": "Finanzas",
-        "caption": "Resumen financiero · Ingresos, egresos, utilidad neta y filtro por periodo",
-        "src": "assets/restaurante-siglo-xxi/finanzas.webp"
-      },
-      {
-        "label": "Admin",
-        "caption": "Panel de administración · Gestión de usuarios, roles, mesas y carta",
-        "src": "assets/restaurante-siglo-xxi/admin.webp"
+        "caption": "Resumen financiero · Utilidad diaria, mensual e histórica, balance visual de ingresos vs. egresos y detalle",
+        "src": "assets/restaurante-siglo-xxi/rest-finanzas.png?v=20261217"
       }
     ]
   },
