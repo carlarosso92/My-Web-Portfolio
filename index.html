@@ -8,7 +8,7 @@
 
   <link rel="stylesheet" href="css/fonts.css" />
   <link rel="stylesheet" href="css/tailwind.css" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
   <link rel="stylesheet" href="css/visor.css" />
 </head>
 <body class="antialiased selection:bg-violetDeep/40 selection:text-ink">
@@ -147,7 +147,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
           <div class="lg:col-span-7 flex flex-col">
             <div id="qqPreviewFrame" class="flex-1 min-h-[260px] rounded border border-lilac/20 bg-obsidian p-4 flex flex-col justify-between mb-3">
-              <button type="button" class="project-cover"><img alt=""></button>
+              <button type="button" class="project-cover" onclick="openProjectModal('queryquest', 'capturas')"><img alt=""></button>
               <p class="font-mono text-[11px] text-muted text-center py-1"></p>
             </div>
 
@@ -225,9 +225,9 @@
         </div>
       </article>
 
-      <!-- Proyectos principales -->
+      <!-- Proyectos 03 a 08 -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- 03 / 08 · Canasta básica -->
+        <!-- 03 / 08 · CinetecaWeb -->
         <article class="reveal card-hud p-5 sm:p-6 flex flex-col">
           <span class="hud-c hud-tl"></span>
           <span class="hud-c hud-tr"></span>
@@ -236,6 +236,206 @@
 
           <div class="flex items-center justify-between gap-2 font-mono text-xs mb-3">
             <span class="text-muted"><span class="text-lilacLight">03</span> / 08</span>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">
+              Aplicación web
+            </span>
+          </div>
+
+          <h3 class="text-xl font-bold text-ink neon-relief-subtle mb-2">CinetecaWeb</h3>
+          <p class="text-sm text-muted leading-relaxed mb-4">
+            Catálogo web de películas con búsqueda, listas personales, reseñas y panel de administración.
+          </p>
+
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('cineteca', 'capturas')" aria-label="Abrir galería de CinetecaWeb">
+            <img src="assets/cineteca/cine-0.webp" alt="Catálogo principal" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 0)">Catálogo</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 1)">Ficha</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 2)">Perfil</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 3)">Admin</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5 mb-5 mt-auto">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Python</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Flask</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">SQLite</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
+          </div>
+
+          <div class="pt-4 border-t border-lilac/15 flex flex-wrap items-center gap-3 font-mono text-xs">
+            <button type="button" onclick="openProjectModal('cineteca', 'capturas')" class="btn-lilac px-4 py-2 rounded">
+              Ver proyecto ↗
+            </button>
+          </div>
+        </article>
+
+        <!-- 04 / 08 · Restaurante Siglo XXI -->
+        <article class="reveal card-hud p-5 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">04</span> / 08</span>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">Gestión web</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-ink mb-2">Restaurante Siglo XXI</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+            Pedidos, cocina, bodega y finanzas conectados en un sistema web por roles, con descuento automático de stock por receta.
+          </p>
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('siglo', 'capturas')" aria-label="Abrir galería de Restaurante Siglo XXI">
+            <img src="assets/restaurante-siglo-xxi/carta.webp" alt="Carta digital" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 0)">Carta</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 1)">Cocina</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 2)">Bodega</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 5)">Finanzas</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">Laravel</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">PHP</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">MySQL</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">PHPUnit</span>
+          </div>
+
+          <div class="pt-4 border-t border-lilac/15 font-mono text-xs">
+            <button type="button" onclick="openProjectModal('siglo', 'capturas')" class="btn-lilac px-4 py-2 rounded">
+              Ver proyecto ↗
+            </button>
+          </div>
+        </article>
+
+        <!-- 05 / 08 · Don Perico -->
+        <article class="reveal card-hud p-5 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">05</span> / 08</span>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">Comercio web</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-ink mb-2">Don Perico</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+            Tienda online y sistema interno por roles para minimarket: catálogo con reservas, caja de ventas, inventario, proveedores e informes.
+          </p>
+
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('perico', 'capturas')" aria-label="Abrir galería de Don Perico">
+            <img src="assets/don-perico/01-inicio.webp" alt="Portada de la tienda Don Perico" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 0)">Tienda</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 1)">Catálogo</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 3)">Ventas</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 6)">Admin</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
+          </div>
+
+          <div class="pt-4 border-t border-lilac/15 font-mono text-xs">
+            <button type="button" onclick="openProjectModal('perico', 'capturas')" class="btn-lilac px-4 py-2 rounded">
+              Ver proyecto ↗
+            </button>
+          </div>
+        </article>
+
+        <!-- 06 / 08 · SistemaVet -->
+        <article class="reveal card-hud p-5 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">06</span> / 08</span>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">Gestión clínica</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-ink mb-2">SistemaVet</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+            Sistema clínico veterinario por roles: administración, recepción, ficha médica, farmacia con control de stock y laboratorio.
+          </p>
+
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('vet', 'capturas')" aria-label="Abrir galería de SistemaVet">
+            <img src="assets/sistemavet/panel.webp" alt="Panel de administración de SistemaVet" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 0)">Panel</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 1)">Consulta</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 2)">Farmacia</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 3)">Laboratorio</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Laravel</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHPUnit</span>
+          </div>
+
+          <div class="pt-4 border-t border-lilac/15 font-mono text-xs">
+            <button type="button" onclick="openProjectModal('vet', 'capturas')" class="btn-lilac px-4 py-2 rounded">
+              Ver proyecto ↗
+            </button>
+          </div>
+        </article>
+
+        <!-- 07 / 08 · Gestión inteligente CESFAM -->
+        <article class="reveal card-hud p-5 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">07</span> / 08</span>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">Inteligencia de negocios</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-ink mb-2">Gestión inteligente CESFAM</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+            Panel de atenciones, tiempos de espera y stock con datos simulados. Proyecto en colaboración con Felipe Cid.
+          </p>
+
+          <button type="button" class="project-cover mb-5" onclick="openProjectModal('cesfam', 'capturas')" aria-label="Abrir galería de Gestión inteligente CESFAM">
+            <img src="assets/cesfam/cesfam-0.webp" alt="Panel de seguimiento operativo" loading="lazy">
+          </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cesfam', 'capturas', 0)">Resumen</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cesfam', 'capturas', 1)">Seguimiento</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cesfam', 'capturas', 2)">Atenciones</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cesfam', 'capturas', 3)">Insumos</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Canvas</span>
+          </div>
+
+          <div class="pt-4 border-t border-lilac/15 font-mono text-xs">
+            <button type="button" onclick="openProjectModal('cesfam', 'capturas')" class="btn-lilac px-4 py-2 rounded">
+              Ver proyecto ↗
+            </button>
+          </div>
+        </article>
+
+        <!-- 08 / 08 · Canasta básica -->
+        <article class="reveal card-hud p-5 sm:p-6 flex flex-col">
+          <span class="hud-c hud-tl"></span>
+          <span class="hud-c hud-tr"></span>
+          <span class="hud-c hud-bl"></span>
+          <span class="hud-c hud-br"></span>
+
+          <div class="flex items-center justify-between gap-2 font-mono text-xs mb-3">
+            <span class="text-muted"><span class="text-lilacLight">08</span> / 08</span>
             <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">
               Automatización
             </span>
@@ -275,203 +475,6 @@
             </button>
             <button id="openCanastaModalBtn" type="button" class="btn-ghost px-4 py-2 rounded">
               Explorar informe ↗
-            </button>
-          </div>
-        </article>
-
-        <article class="reveal card-hud p-5 sm:p-6 flex flex-col">
-          <span class="hud-c hud-tl"></span>
-          <span class="hud-c hud-tr"></span>
-          <span class="hud-c hud-bl"></span>
-          <span class="hud-c hud-br"></span>
-
-          <div class="flex items-center justify-between gap-2 font-mono text-xs mb-3">
-            <span class="text-muted"><span class="text-lilacLight">04</span> / 08</span>
-            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">
-              Aplicación web
-            </span>
-          </div>
-
-          <h3 class="text-xl font-bold text-ink neon-relief-subtle mb-2">CinetecaWeb</h3>
-          <p class="text-sm text-muted leading-relaxed mb-4">
-            Catálogo web de películas con búsqueda, listas personales, reseñas y panel de administración.
-          </p>
-
-          <button type="button" class="project-cover mb-5" onclick="openProjectModal('cineteca', 'capturas')" aria-label="Abrir galería de CinetecaWeb">
-            <img src="assets/cineteca/cine-0.webp" alt="Catálogo principal" loading="lazy">
-          </button>
-          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 0)">Catálogo</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 1)">Ficha</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 2)">Perfil</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cineteca', 'capturas', 3)">Admin</button>
-          </div>
-          <div class="flex flex-wrap gap-1.5 mb-5">
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Python</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Flask</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">SQLite</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
-          </div>
-
-          <div class="pt-4 border-t border-lilac/15 flex flex-wrap items-center gap-3 font-mono text-xs">
-            <button type="button" onclick="openProjectModal('cineteca', 'capturas')" class="btn-lilac px-4 py-2 rounded">
-              Ver proyecto ↗
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <!-- Más proyectos -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <article class="reveal card-hud p-5 flex flex-col">
-          <span class="hud-c hud-tl"></span>
-          <span class="hud-c hud-tr"></span>
-          <span class="hud-c hud-bl"></span>
-          <span class="hud-c hud-br"></span>
-
-          <div class="flex items-center justify-between font-mono text-xs mb-3">
-            <span class="text-muted"><span class="text-lilacLight">05</span> / 08</span>
-            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">Gestión web</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-ink mb-2">Restaurante Siglo XXI</h3>
-          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
-            Pedidos, cocina, bodega y finanzas conectados en un sistema web por roles, con descuento automático de stock por receta.
-          </p>
-          <button type="button" class="project-cover mb-5" onclick="openProjectModal('siglo', 'capturas')" aria-label="Abrir galería de Restaurante Siglo XXI">
-            <img src="assets/restaurante-siglo-xxi/carta.webp" alt="Carta digital" loading="lazy">
-          </button>
-          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 0)">Carta</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 1)">Cocina</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 2)">Bodega</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 5)">Finanzas</button>
-          </div>
-          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
-            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">Laravel</span>
-            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">PHP</span>
-            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">MySQL</span>
-            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">PHPUnit</span>
-          </div>
-
-          <div class="pt-4 border-t border-lilac/15 font-mono text-xs">
-            <button type="button" onclick="openProjectModal('siglo', 'capturas')" class="btn-lilac px-4 py-2 rounded">
-              Ver proyecto ↗
-            </button>
-          </div>
-        </article>
-        <article class="reveal card-hud p-5 flex flex-col">
-          <span class="hud-c hud-tl"></span>
-          <span class="hud-c hud-tr"></span>
-          <span class="hud-c hud-bl"></span>
-          <span class="hud-c hud-br"></span>
-
-          <div class="flex items-center justify-between font-mono text-xs mb-3">
-            <span class="text-muted"><span class="text-lilacLight">06</span> / 08</span>
-            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">Comercio web</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-ink mb-2">Don Perico</h3>
-          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
-            Tienda online y sistema interno por roles para minimarket: catálogo con reservas, caja de ventas, inventario, proveedores e informes.
-          </p>
-
-          <button type="button" class="project-cover mb-5" onclick="openProjectModal('perico', 'capturas')" aria-label="Abrir galería de Don Perico">
-            <img src="assets/don-perico/01-inicio.webp" alt="Portada de la tienda Don Perico" loading="lazy">
-          </button>
-          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 0)">Tienda</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 1)">Catálogo</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 3)">Ventas</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 6)">Admin</button>
-          </div>
-          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
-          </div>
-
-          <div class="pt-4 border-t border-lilac/15 font-mono text-xs">
-            <button type="button" onclick="openProjectModal('perico', 'capturas')" class="btn-lilac px-4 py-2 rounded">
-              Ver proyecto ↗
-            </button>
-          </div>
-        </article>
-
-        <article class="reveal card-hud p-5 flex flex-col">
-          <span class="hud-c hud-tl"></span>
-          <span class="hud-c hud-tr"></span>
-          <span class="hud-c hud-bl"></span>
-          <span class="hud-c hud-br"></span>
-
-          <div class="flex items-center justify-between font-mono text-xs mb-3">
-            <span class="text-muted"><span class="text-lilacLight">07</span> / 08</span>
-            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">Gestión clínica</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-ink mb-2">SistemaVet</h3>
-          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
-            Sistema clínico veterinario por roles: administración, recepción, ficha médica, farmacia con control de stock y laboratorio.
-          </p>
-
-          <button type="button" class="project-cover mb-5" onclick="openProjectModal('vet', 'capturas')" aria-label="Abrir galería de SistemaVet">
-            <img src="assets/sistemavet/panel.webp" alt="Panel de administración de SistemaVet" loading="lazy">
-          </button>
-          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 0)">Panel</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 1)">Consulta</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 2)">Farmacia</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 3)">Laboratorio</button>
-          </div>
-          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Laravel</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHPUnit</span>
-          </div>
-
-          <div class="pt-4 border-t border-lilac/15 font-mono text-xs">
-            <button type="button" onclick="openProjectModal('vet', 'capturas')" class="btn-lilac px-4 py-2 rounded">
-              Ver proyecto ↗
-            </button>
-          </div>
-        </article>
-
-        <article class="reveal card-hud p-5 flex flex-col">
-          <span class="hud-c hud-tl"></span>
-          <span class="hud-c hud-tr"></span>
-          <span class="hud-c hud-bl"></span>
-          <span class="hud-c hud-br"></span>
-
-          <div class="flex items-center justify-between font-mono text-xs mb-3">
-            <span class="text-muted"><span class="text-lilacLight">08</span> / 08</span>
-            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-neonCyan/35 text-neonCyan bg-neonCyan/10">Inteligencia de negocios</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-ink mb-2">Gestión inteligente CESFAM</h3>
-          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
-            Panel de atenciones, tiempos de espera y stock con datos simulados. Proyecto en colaboración con Felipe Cid.
-          </p>
-
-          <button type="button" class="project-cover mb-5" onclick="openProjectModal('cesfam', 'capturas')" aria-label="Abrir galería de Gestión inteligente CESFAM">
-            <img src="assets/cesfam/cesfam-0.webp" alt="Panel de seguimiento operativo" loading="lazy">
-          </button>
-          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cesfam', 'capturas', 0)">Resumen</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cesfam', 'capturas', 1)">Seguimiento</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cesfam', 'capturas', 2)">Atenciones</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('cesfam', 'capturas', 3)">Insumos</button>
-          </div>
-          <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">JavaScript</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Canvas</span>
-          </div>
-
-          <div class="pt-4 border-t border-lilac/15 font-mono text-xs">
-            <button type="button" onclick="openProjectModal('cesfam', 'capturas')" class="btn-lilac px-4 py-2 rounded">
-              Ver proyecto ↗
             </button>
           </div>
         </article>
@@ -639,12 +642,12 @@
   </dialog>
 
   <!-- Datos compartidos y comportamiento por sección. -->
-  <script src="js/datos/proyectos.js"></script>
+  <script src="js/datos/proyectos.js?v=2"></script>
   <script src="js/datos/precios.js"></script>
   <script src="js/navegacion.js"></script>
-  <script src="js/queryquest.js"></script>
+  <script src="js/queryquest.js?v=2"></script>
   <script src="js/canasta.js"></script>
-  <script src="js/galeria.js"></script>
+  <script src="js/galeria.js?v=2"></script>
   <script src="js/visor.js"></script>
   <script src="js/constelaciones.js"></script>
 </body>

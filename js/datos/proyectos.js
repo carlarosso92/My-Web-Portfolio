@@ -40,10 +40,6 @@ const projectDetails = {
         "src": "assets/queryquest/query-6.webp"
       },
       {
-        "label": "Vista móvil",
-        "src": "assets/queryquest/query-7.webp"
-      },
-      {
         "label": "Inicio de sesión",
         "src": "assets/queryquest/query-8.webp"
       },
@@ -133,7 +129,7 @@ const projectDetails = {
     ]
   },
   "canasta": {
-    "meta": "03 / 08 · AUTOMATIZACIÓN",
+    "meta": "08 / 08 · AUTOMATIZACIÓN",
     "title": "Canasta básica",
     "summary": "Automatización de consulta de precios a partir de una lista de compras. Python y Selenium buscan los productos y filtran coincidencias por descripción; SQL Server almacena marca, descripción y precio para calcular mínimos, promedios y máximos; finalmente, el script genera el libro de Excel y lo envía por correo.",
     "stack": [
@@ -159,7 +155,7 @@ const projectDetails = {
     ]
   },
   "cineteca": {
-    "meta": "04 / 08 · APLICACIÓN WEB",
+    "meta": "03 / 08 · APLICACIÓN WEB",
     "title": "CinetecaWeb",
     "summary": "Evolución web de la aplicación de escritorio, construida en Python y Flask con persistencia en SQLite. Permite explorar el catálogo y leer reseñas como visitante; las cuentas registradas pueden organizar favoritas, vistas y pendientes, además de publicar y editar sus propias reseñas. Incorpora un panel de administración para gestionar películas, afiches, géneros, dirección y reparto. Collage de acceso por Carla Rosso; lentes y personaje de popcorn por Felipe Cid.",
     "stack": [
@@ -197,7 +193,7 @@ const projectDetails = {
     ]
   },
   "siglo": {
-    "meta": "05 / 08 · GESTIÓN WEB",
+    "meta": "04 / 08 · GESTIÓN WEB",
     "title": "Restaurante Siglo XXI",
     "summary": "Migrado a Laravel con autenticación y middleware por rol, precios validados en servidor y pruebas automatizadas en PHPUnit. El cliente arma su pedido desde la carta digital; cocina gestiona la cola FIFO y descuenta automáticamente los ingredientes según cada receta al marcar un pedido listo; bodega controla stock, recetas y reposición a proveedores; administración gestiona usuarios, mesas y productos; y finanzas consolida ingresos, egresos y utilidad por periodo.",
     "stack": [
@@ -246,7 +242,7 @@ const projectDetails = {
     ]
   },
   "perico": {
-    "meta": "06 / 08 · COMERCIO WEB",
+    "meta": "05 / 08 · COMERCIO WEB",
     "title": "Don Perico",
     "summary": "Sistema integral de comercio y gestión interna diseñado a partir de levantamiento de requisitos y modelado UML, con accesos diferenciados para Cliente, Empleado y Administrador. La tienda ofrece portada de ofertas, catálogo filtrable por categorías y subcategorías y reservas online; empleados operan punto de venta con descuentos, gestión de reservas y devoluciones; y administración controla inventario con código de barras, categorías, proveedores, personal y reportes en PDF y Excel.",
     "stack": [
@@ -319,7 +315,7 @@ const projectDetails = {
     ]
   },
   "vet": {
-    "meta": "07 / 08 · GESTIÓN CLÍNICA",
+    "meta": "06 / 08 · GESTIÓN CLÍNICA",
     "title": "SistemaVet",
     "summary": "Migrado a Laravel con autenticación, middleware por rol (Administrador, Recepcionista, Veterinario, Farmacéutico y Laboratorio) y pruebas automatizadas en PHPUnit. Conecta la agenda de recepción y ficha clínica del paciente con la emisión y dispensación atómica de recetas en farmacia (con descuento de stock e historial de movimientos) y el ciclo de órdenes de exámenes en laboratorio.",
     "stack": [
@@ -353,7 +349,7 @@ const projectDetails = {
     ]
   },
   "cesfam": {
-    "meta": "08 / 08 · INTELIGENCIA DE NEGOCIOS",
+    "meta": "07 / 08 · INTELIGENCIA DE NEGOCIOS",
     "title": "Gestión inteligente CESFAM",
     "summary": "Junto a Felipe Cid desarrollé un panel para analizar la gestión de un centro de salud familiar con datos simulados. Los filtros permiten comparar áreas y meses, revisar inasistencias y tiempos de espera e identificar insumos bajo el nivel mínimo. La vista de seguimiento reúne las situaciones que requieren atención y las acciones sugeridas.",
     "stack": [
