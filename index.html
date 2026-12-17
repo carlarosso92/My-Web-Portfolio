@@ -416,21 +416,28 @@
 
           <h3 class="text-lg font-bold text-ink mb-2">SistemaVet</h3>
           <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
-            Sistema para clínica veterinaria con módulos separados por área, incluyendo farmacia y laboratorio.
+            Sistema clínico veterinario por roles: administración, recepción, ficha médica, farmacia con control de stock y laboratorio.
           </p>
 
           <button type="button" class="project-cover mb-5" onclick="openProjectModal('vet', 'capturas')" aria-label="Abrir galería de SistemaVet">
-            <img src="assets/sistemavet/vet-0.webp" alt="Acceso de empleados" loading="lazy">
+            <img src="assets/sistemavet/panel.webp" alt="Panel de administración de SistemaVet" loading="lazy">
           </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 0)">Panel</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 1)">Consulta</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 2)">Farmacia</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('vet', 'capturas', 3)">Laboratorio</button>
+          </div>
           <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">Laravel</span>
             <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
             <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
-            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">CSS</span>
+            <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHPUnit</span>
           </div>
 
           <div class="pt-3 border-t border-lilac/15 font-mono text-[11px]">
             <button type="button" onclick="openProjectModal('vet', 'capturas')" class="text-muted hover:text-lilacLight transition-colors">
-              Ver captura y detalle ↗
+              Ver capturas y detalle ↗
             </button>
           </div>
         </article>

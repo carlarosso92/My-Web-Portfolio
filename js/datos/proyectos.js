@@ -205,31 +205,38 @@ const projectDetails = {
     "cover": 0,
     "screens": [
       {
-        "label": "Carta digital · Selección de mesa, carrito en sesión y precios validados en servidor",
+        "label": "Carta",
+        "caption": "Carta digital · Selección de mesa, carrito en sesión y precios validados en servidor",
         "src": "assets/restaurante-siglo-xxi/carta.webp"
       },
       {
-        "label": "Monitor de cocina · Cola FIFO con descuento automático de stock por receta",
+        "label": "Cocina",
+        "caption": "Monitor de cocina · Cola FIFO con descuento automático de stock por receta",
         "src": "assets/restaurante-siglo-xxi/cocina.webp"
       },
       {
-        "label": "Bodega e inventario · Control de insumos y alertas de stock bajo el mínimo",
+        "label": "Bodega",
+        "caption": "Bodega e inventario · Control de insumos y alertas de stock bajo el mínimo",
         "src": "assets/restaurante-siglo-xxi/bodega.webp"
       },
       {
-        "label": "Gestión de recetas · Ingredientes y cantidades vinculadas a cada plato",
+        "label": "Recetas",
+        "caption": "Gestión de recetas · Ingredientes y cantidades vinculadas a cada plato",
         "src": "assets/restaurante-siglo-xxi/recetas.webp"
       },
       {
-        "label": "Pedidos a proveedores · Órdenes con ítems y reposición automática al recibir",
+        "label": "Proveedores",
+        "caption": "Pedidos a proveedores · Órdenes con ítems y reposición automática al recibir",
         "src": "assets/restaurante-siglo-xxi/proveedores.webp"
       },
       {
-        "label": "Resumen financiero · Ingresos, egresos, utilidad neta y filtro por periodo",
+        "label": "Finanzas",
+        "caption": "Resumen financiero · Ingresos, egresos, utilidad neta y filtro por periodo",
         "src": "assets/restaurante-siglo-xxi/finanzas.webp"
       },
       {
-        "label": "Panel de administración · Gestión de usuarios, roles, mesas y carta",
+        "label": "Admin",
+        "caption": "Panel de administración · Gestión de usuarios, roles, mesas y carta",
         "src": "assets/restaurante-siglo-xxi/admin.webp"
       }
     ]
@@ -266,17 +273,34 @@ const projectDetails = {
   "vet": {
     "meta": "07 / 08 · GESTIÓN CLÍNICA",
     "title": "SistemaVet",
-    "summary": "Plataforma interna donde cada área de la clínica dispone de su propio espacio de trabajo, ingresando desde una pantalla de acceso común para gestionar las tareas correspondientes.",
+    "summary": "Migrado a Laravel con autenticación, middleware por rol (Administrador, Recepcionista, Veterinario, Farmacéutico y Laboratorio) y pruebas automatizadas en PHPUnit. Conecta la agenda de recepción y ficha clínica del paciente con la emisión y dispensación atómica de recetas en farmacia (con descuento de stock e historial de movimientos) y el ciclo de órdenes de exámenes en laboratorio.",
     "stack": [
+      "Laravel",
       "PHP",
       "MySQL",
-      "CSS"
+      "PHPUnit"
     ],
     "cover": 0,
     "screens": [
       {
-        "label": "Acceso de empleados",
-        "src": "assets/sistemavet/vet-0.webp"
+        "label": "Panel",
+        "caption": "Panel de administración · Indicadores clínicos, accesos por área y gestión de usuarios por rol",
+        "src": "assets/sistemavet/panel.webp"
+      },
+      {
+        "label": "Consulta",
+        "caption": "Consulta veterinaria · Ficha del paciente, agenda de citas e historial clínico integrado",
+        "src": "assets/sistemavet/consulta.webp"
+      },
+      {
+        "label": "Farmacia",
+        "caption": "Farmacia veterinaria · Dispensación de recetas con descuento de stock y alertas de reposición",
+        "src": "assets/sistemavet/farmacia.webp"
+      },
+      {
+        "label": "Laboratorio",
+        "caption": "Laboratorio · Órdenes de exámenes, programación de muestras y carga de resultados",
+        "src": "assets/sistemavet/laboratorio.webp"
       }
     ]
   },

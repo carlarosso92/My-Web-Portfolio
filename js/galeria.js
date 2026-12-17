@@ -23,7 +23,7 @@ function renderProjectGallery(key, activeIndex = 0) {
         <img src="${currentScreen.src}" alt="${data.title} — ${currentScreen.label}" />
         <span>⤢ Ampliar</span>
       </button>
-      <p class="caption font-mono text-xs text-lilacLight" aria-live="polite">${currentScreen.label}</p>
+      <p class="caption font-mono text-xs text-lilacLight" aria-live="polite">${currentScreen.caption || currentScreen.label}</p>
 
       ${
         data.screens.length > 1
@@ -37,7 +37,7 @@ function renderProjectGallery(key, activeIndex = 0) {
                       onclick="selectProjectScreen(${idx})"
                       class="tab-pill ${idx === activeIndex ? 'active' : ''} px-2.5 py-1 rounded"
                     >
-                      ${screen.label}
+                      ${screen.tab || screen.label}
                     </button>
                   `
                 )
