@@ -2,7 +2,7 @@ const projectDetails = {
   "queryquest": {
     "meta": "01 / 08 · EDUCACIÓN INTERACTIVA",
     "title": "QueryQuest",
-    "summary": "Aventura educativa desarrollada junto a Felipe Cid para practicar SQL en 30 misiones distribuidas en tres regiones. El estudiante escribe consultas, revisa su historial de intentos y recibe retroalimentación inmediata hasta obtener una constancia de finalización. Incluye un panel docente para seguir el avance del curso y revisar las soluciones de cada estudiante.",
+    "summary": "Aventura educativa creada junto a Felipe Cid para que aprender a consultar bases de datos (SQL) sea entretenido y práctico en lugar de teórico. A través de 30 misiones divididas en tres regiones, cada estudiante resuelve desafíos reales con retroalimentación inmediata hasta obtener su constancia de finalización. Además, ofrece un panel docente que facilita acompañar el avance del curso y revisar las respuestas de cada alumno.",
     "stack": [
       "JavaScript",
       "PHP",
@@ -71,7 +71,7 @@ const projectDetails = {
   "mum": {
     "meta": "02 / 08 · PROYECTO REAL · COLABORATIVO",
     "title": "MUM · Museo Urbano del Mayaca",
-    "summary": "El Museo Urbano del Mayaca permite explorar la biodiversidad y los ocho sectores del humedal entre Quillota y La Cruz. Las capturas corresponden al entorno de QA del proyecto colaborativo de AIEP Valparaíso, consultado el 15 de diciembre de 2026.",
+    "summary": "Proyecto colaborativo de AIEP Valparaíso creado para acercar la biodiversidad y los ocho sectores del humedal Mayaca (entre Quillota y La Cruz) a la comunidad. Mi aporte abarcó desde definir qué necesitaba el sitio y reorganizar toda su información para que sea fácil de consultar, hasta comprobar que cada pantalla funcionara correctamente tanto en computador como en teléfono antes de su publicación.",
     "externalLink": {
       "label": "Ver sitio QA ↗",
       "url": "https://mum-front-qa.pages.dev/"
@@ -143,7 +143,7 @@ const projectDetails = {
   "canasta": {
     "meta": "08 / 08 · AUTOMATIZACIÓN",
     "title": "Canasta básica",
-    "summary": "Automatización de consulta de precios a partir de una lista de compras. Python y Selenium buscan los productos y filtran coincidencias por descripción; SQL Server almacena marca, descripción y precio para calcular mínimos, promedios y máximos; finalmente, el script genera el libro de Excel y lo envía por correo.",
+    "summary": "Proyecto desarrollado junto a Felipe Cid y Patricio Bustamante para resolver un problema cotidiano: comparar precios de la canasta básica a mano consume horas y suele generar errores. A partir de una lista de compras, el sistema consulta automáticamente los precios y disponibilidad de más de 30 productos en supermercados online (como Jumbo), organiza la información calculando precios mínimos, promedios y máximos, y envía un informe claro en Excel directo al correo. Así ayuda a las familias a encontrar opciones más económicas y a pequeños comerciantes a tomar mejores decisiones de compra con datos confiables y actualizados.",
     "stack": [
       "Python",
       "Selenium",
@@ -172,7 +172,7 @@ const projectDetails = {
   "cineteca": {
     "meta": "03 / 08 · APLICACIÓN WEB",
     "title": "CinetecaWeb",
-    "summary": "Evolución web de la aplicación de escritorio, construida en Python y Flask con persistencia en SQLite. Permite explorar el catálogo y leer reseñas como visitante; las cuentas registradas pueden organizar favoritas, vistas y pendientes, además de publicar y editar sus propias reseñas. Incorpora un panel de administración para gestionar películas, afiches, géneros, dirección y reparto. Collage de acceso por Carla Rosso; lentes y personaje de popcorn por Felipe Cid.",
+    "summary": "Aplicación web pensada para amantes del cine que buscan ordenar su catálogo y descubrir nuevas recomendaciones en un solo lugar. Cualquier visitante puede explorar películas y leer opiniones; quienes se registran pueden crear sus listas de favoritas, vistas y pendientes, además de publicar sus propias reseñas. Incluye un panel interno para mantener al día estrenos, afiches, géneros y reparto. Collage de acceso por Carla Rosso; ilustraciones de lentes y personaje por Felipe Cid.",
     "stack": [
       "Python",
       "Flask",
@@ -216,7 +216,7 @@ const projectDetails = {
   "siglo": {
     "meta": "04 / 08 · GESTIÓN WEB",
     "title": "Restaurante Siglo XXI",
-    "summary": "Desarrollado en Laravel con autenticación y middleware por rol, precios validados en servidor y pruebas automatizadas en PHPUnit. El cliente arma su pedido desde la carta digital; cocina gestiona la cola FIFO y descuenta automáticamente los ingredientes según cada receta al marcar un pedido listo; bodega controla stock, recetas y reposición a proveedores; administración gestiona usuarios, mesas y productos; y finanzas consolida ingresos, egresos y utilidad por periodo.",
+    "summary": "Solución web diseñada para ordenar la operación diaria de un restaurante y evitar quiebres de inventario o confusiones entre mesas y cocina. Los clientes eligen desde una carta digital; cocina recibe los pedidos en orden de llegada y, al marcar un plato listo, se descuentan automáticamente los ingredientes de bodega según su receta. También centraliza reposiciones a proveedores, gestión del equipo y el balance de ingresos, gastos y utilidades del negocio.",
     "stack": [
       "Laravel",
       "PHP",
@@ -265,7 +265,7 @@ const projectDetails = {
   "perico": {
     "meta": "05 / 08 · COMERCIO WEB",
     "title": "Don Perico",
-    "summary": "Sistema integral de comercio y gestión interna diseñado a partir de levantamiento de requisitos y modelado UML, con accesos diferenciados para Cliente, Empleado y Administrador. La tienda ofrece portada de ofertas, catálogo filtrable por categorías y subcategorías y reservas online; al finalizar una venta o reserva, el sistema automatiza el cálculo de descuentos vigentes, la actualización de stock y la generación inmediata de la boleta/comprobante en PDF con Dompdf. Administración controla además inventario con código de barras, ingreso de productos vinculados a factura de proveedor, personal y reportes en PDF y Excel.",
+    "summary": "Sistema completo pensado para modernizar un minimarket de barrio conectando su tienda online con la operación interna. Los clientes pueden revisar ofertas, armar su carrito y reservar pedidos para retirar en tienda; el equipo prepara los paquetes con una lista interactiva y procesa las ventas en caja. Al finalizar cada compra, el sistema aplica automáticamente los descuentos vigentes, actualiza el inventario y genera la boleta en PDF al instante, además de ofrecer control de proveedores, personal y reportes en PDF y Excel.",
     "stack": [
       "PHP",
       "MySQL",
@@ -318,7 +318,7 @@ const projectDetails = {
   "vet": {
     "meta": "06 / 08 · GESTIÓN CLÍNICA",
     "title": "SistemaVet",
-    "summary": "Desarrollado en Laravel con autenticación, middleware por rol (Administrador, Recepcionista, Veterinario, Farmacéutico y Laboratorio) y pruebas automatizadas en PHPUnit. Conecta la agenda de recepción y ficha clínica del paciente con la emisión y dispensación atómica de recetas en farmacia (con descuento de stock e historial de movimientos) y el ciclo de órdenes de exámenes en laboratorio.",
+    "summary": "Sistema de gestión clínica pensado para coordinar a todo el equipo de una veterinaria (administración, recepción, veterinarios, farmacia y laboratorio) sin depender de papeles sueltos. Conecta el registro de tutores y mascotas con la agenda de citas y la ficha clínica de cada consulta. Cuando el veterinario indica un tratamiento o examen, farmacia puede entregar la receta descontando el stock automáticamente y laboratorio sube los resultados directo a la ficha del paciente.",
     "stack": [
       "Laravel",
       "PHP",
@@ -357,7 +357,7 @@ const projectDetails = {
   "cesfam": {
     "meta": "07 / 08 · INTELIGENCIA DE NEGOCIOS",
     "title": "Gestión inteligente CESFAM",
-    "summary": "Junto a Felipe Cid desarrollé un panel para analizar la gestión de un centro de salud familiar con datos simulados. Los filtros permiten comparar áreas y meses, revisar inasistencias y tiempos de espera e identificar insumos bajo el nivel mínimo. La vista de seguimiento reúne las situaciones que requieren atención y las acciones sugeridas.",
+    "summary": "Panel de análisis creado junto a Felipe Cid para ayudar a los equipos directivos de un CESFAM a detectar problemas antes de que afecten a los pacientes (trabajado con datos simulados). Permite comparar áreas y meses en segundos, visualizar tasas de inasistencia y tiempos de espera, identificar medicamentos o insumos por debajo del mínimo y priorizar situaciones críticas con acciones concretas sugeridas.",
     "stack": [
       "PHP",
       "MySQL",
