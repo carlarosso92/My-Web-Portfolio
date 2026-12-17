@@ -244,7 +244,7 @@ const projectDetails = {
   "perico": {
     "meta": "06 / 08 · COMERCIO WEB",
     "title": "Don Perico",
-    "summary": "Aplicación web que separa el catálogo orientado a clientes de las vistas internas de administración y empleados. Las capturas corresponden al diseño documentado en el informe del proyecto.",
+    "summary": "Sistema integral de comercio y gestión interna diseñado a partir de levantamiento de requisitos y modelado UML, con accesos diferenciados para Cliente, Empleado y Administrador. La tienda ofrece portada de ofertas, catálogo filtrable por categorías y subcategorías y reservas online; empleados operan punto de venta con descuentos, gestión de reservas y devoluciones; y administración controla inventario con código de barras, categorías, proveedores, personal y reportes en PDF y Excel.",
     "stack": [
       "PHP",
       "MySQL",
@@ -254,19 +254,63 @@ const projectDetails = {
     "screens": [
       {
         "label": "Inicio",
-        "src": "assets/don-perico/perico-0.webp"
+        "caption": "Tienda · Portada con carrusel de ofertas, buscador y productos destacados",
+        "src": "assets/don-perico/01-inicio.webp"
       },
       {
-        "label": "Productos",
-        "src": "assets/don-perico/perico-1.webp"
+        "label": "Catálogo",
+        "caption": "Tienda · Catálogo con filtros por categoría y subcategoría y carrito de reservas",
+        "src": "assets/don-perico/02-catalogo.webp"
       },
       {
-        "label": "Administración",
-        "src": "assets/don-perico/perico-2.webp"
+        "label": "Empleado",
+        "caption": "Panel de empleado · Accesos operativos del cajero a ventas, reservas, devoluciones e inventario",
+        "src": "assets/don-perico/03-empleado.webp"
       },
       {
-        "label": "Empleados",
-        "src": "assets/don-perico/perico-3.webp"
+        "label": "Ventas",
+        "caption": "Punto de venta · Buscador de productos, descuentos aplicados y carrito para procesar boleta",
+        "src": "assets/don-perico/04-ventas.webp"
+      },
+      {
+        "label": "Reservas",
+        "caption": "Gestión de reservas · Pedidos online con horario de retiro, detalle y procesamiento o anulación",
+        "src": "assets/don-perico/05-reservas.webp"
+      },
+      {
+        "label": "Devoluciones",
+        "caption": "Devoluciones · Registro y seguimiento de montos devueltos, motivo y tipo de devolución",
+        "src": "assets/don-perico/06-devoluciones.webp"
+      },
+      {
+        "label": "Admin",
+        "caption": "Panel de administrador · Centro de control con acceso a los 10 módulos del negocio",
+        "src": "assets/don-perico/07-admin.webp"
+      },
+      {
+        "label": "Inventario",
+        "caption": "Inventario · Gestión de productos con código de barras, categoría, stock y proveedor",
+        "src": "assets/don-perico/08-inventario.webp"
+      },
+      {
+        "label": "Categorías",
+        "caption": "Categorías · Administración de categorías y subcategorías del catálogo",
+        "src": "assets/don-perico/09-categorias.webp"
+      },
+      {
+        "label": "Proveedores",
+        "caption": "Proveedores · Directorio de proveedores, datos de contacto y control de pagos",
+        "src": "assets/don-perico/10-proveedores.webp"
+      },
+      {
+        "label": "Usuarios",
+        "caption": "Gestión de empleados · Administración de personal interno, cargos y sueldos",
+        "src": "assets/don-perico/11-empleados.webp"
+      },
+      {
+        "label": "Informes",
+        "caption": "Reportes · Exportación de informes en PDF y Excel para ventas, inventario, proveedores y devoluciones",
+        "src": "assets/don-perico/12-informes.webp"
       }
     ]
   },

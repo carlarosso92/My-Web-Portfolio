@@ -379,12 +379,18 @@
 
           <h3 class="text-lg font-bold text-ink mb-2">Don Perico</h3>
           <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
-            Catálogo de minimarket y paneles diferenciados para administración y empleados.
+            Tienda online y sistema interno por roles para minimarket: catálogo con reservas, caja de ventas, inventario, proveedores e informes.
           </p>
 
           <button type="button" class="project-cover mb-5" onclick="openProjectModal('perico', 'capturas')" aria-label="Abrir galería de Don Perico">
-            <img src="assets/don-perico/perico-0.webp" alt="Inicio" loading="lazy">
+            <img src="assets/don-perico/01-inicio.webp" alt="Portada de la tienda Don Perico" loading="lazy">
           </button>
+          <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 0)">Tienda</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 1)">Catálogo</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 3)">Ventas</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('perico', 'capturas', 6)">Admin</button>
+          </div>
           <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
             <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">PHP</span>
             <span class="font-mono text-[10px] stack-tag px-2 py-0.5 rounded">MySQL</span>
