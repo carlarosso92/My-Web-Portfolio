@@ -64,7 +64,15 @@ function renderProjectGallery(key, activeIndex = 0) {
         </a>
       </div>
     `
-    : '';
+    : key === 'canasta'
+      ? `
+        <div class="pt-3 border-t border-lilac/15">
+          <button type="button" onclick="openCanastaReport()" class="btn-lilac font-mono text-xs px-4 py-2 rounded inline-flex items-center gap-1.5">
+            Explorar informe interactivo ↗
+          </button>
+        </div>
+      `
+      : '';
 
   projModalBody.innerHTML = `
     <div class="project-modal-grid">

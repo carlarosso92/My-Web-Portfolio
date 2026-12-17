@@ -32,11 +32,6 @@ const projectDetails = {
         "src": "assets/queryquest/query-3.webp"
       },
       {
-        "label": "Historial",
-        "caption": "Historial de intentos · Registro de consultas enviadas y resultados obtenidos por misión",
-        "src": "assets/queryquest/query-4.webp"
-      },
-      {
         "label": "Docente",
         "caption": "Panel docente · Seguimiento del avance del curso y revisión de soluciones por estudiante",
         "src": "assets/queryquest/query-5.webp"
@@ -221,7 +216,7 @@ const projectDetails = {
   "siglo": {
     "meta": "04 / 08 · GESTIÓN WEB",
     "title": "Restaurante Siglo XXI",
-    "summary": "Migrado a Laravel con autenticación y middleware por rol, precios validados en servidor y pruebas automatizadas en PHPUnit. El cliente arma su pedido desde la carta digital; cocina gestiona la cola FIFO y descuenta automáticamente los ingredientes según cada receta al marcar un pedido listo; bodega controla stock, recetas y reposición a proveedores; administración gestiona usuarios, mesas y productos; y finanzas consolida ingresos, egresos y utilidad por periodo.",
+    "summary": "Desarrollado en Laravel con autenticación y middleware por rol, precios validados en servidor y pruebas automatizadas en PHPUnit. El cliente arma su pedido desde la carta digital; cocina gestiona la cola FIFO y descuenta automáticamente los ingredientes según cada receta al marcar un pedido listo; bodega controla stock, recetas y reposición a proveedores; administración gestiona usuarios, mesas y productos; y finanzas consolida ingresos, egresos y utilidad por periodo.",
     "stack": [
       "Laravel",
       "PHP",
@@ -279,81 +274,51 @@ const projectDetails = {
     "cover": 0,
     "screens": [
       {
-        "label": "Inicio",
-        "caption": "Tienda · Portada con carrusel de ofertas, buscador y productos destacados",
-        "src": "assets/don-perico/01-inicio.webp"
+        "label": "Inicio y Ofertas",
+        "caption": "Tienda · Portada con banner promocional, buscador integrado y sección de ofertas destacadas",
+        "src": "assets/don-perico/dp-01-inicio.png"
       },
       {
-        "label": "Catálogo",
-        "caption": "Tienda · Catálogo con filtros por categoría y subcategoría y carrito de reservas",
-        "src": "assets/don-perico/02-catalogo.webp"
+        "label": "Carrito",
+        "caption": "Carrito lateral · Gestión de productos seleccionados, controles de cantidad y total para reservar",
+        "src": "assets/don-perico/dp-02-carrito.png"
       },
       {
-        "label": "Perfil",
-        "caption": "Cliente · Edición de datos personales e historial de reservas activas",
-        "src": "assets/don-perico/13-perfil.webp"
+        "label": "Panel Admin",
+        "caption": "Panel de administrador · KPIs en vivo (reservas, inventario, alertas de stock y ofertas) y acceso a los 10 módulos",
+        "src": "assets/don-perico/dp-03-admin.png"
       },
       {
-        "label": "Empleado",
-        "caption": "Panel de empleado · Accesos operativos del cajero a ventas, reservas, devoluciones e inventario",
-        "src": "assets/don-perico/03-empleado.webp"
+        "label": "Preparar Reserva",
+        "caption": "Armado de pedidos · Pantalla emergente interactiva con checklist, barra de progreso y cierre de entrega",
+        "src": "assets/don-perico/dp-04-preparar-reserva.png"
       },
       {
-        "label": "Ventas",
-        "caption": "Punto de venta · Buscador de productos, descuentos aplicados y carrito para procesar boleta",
-        "src": "assets/don-perico/04-ventas.webp"
+        "label": "Comprobante",
+        "caption": "Comprobante de reserva · Ticket imprimible con código de retiro, detalle de productos y total CLP",
+        "src": "assets/don-perico/dp-05-comprobante-reserva.png"
       },
       {
-        "label": "Reservas",
-        "caption": "Gestión de reservas · Pedidos online con horario de retiro, detalle y procesamiento o anulación",
-        "src": "assets/don-perico/05-reservas.webp"
+        "label": "Punto de Venta",
+        "caption": "Caja / POS · Buscador rápido, alertas de stock, descuentos aplicados automáticamente y carrito en caja",
+        "src": "assets/don-perico/dp-06-ventas.png"
       },
       {
-        "label": "Devoluciones",
-        "caption": "Devoluciones · Registro y seguimiento de montos devueltos, motivo y tipo de devolución",
-        "src": "assets/don-perico/06-devoluciones.webp"
+        "label": "Agregar Productos",
+        "caption": "Ingreso de inventario · Alta de múltiples productos vinculados a proveedor, factura y categoría",
+        "src": "assets/don-perico/dp-07-agregar-producto.png"
       },
       {
-        "label": "Admin",
-        "caption": "Panel de administrador · Centro de control con acceso a los 10 módulos del negocio",
-        "src": "assets/don-perico/07-admin.webp"
-      },
-      {
-        "label": "Inventario",
-        "caption": "Inventario · Gestión de productos con código de barras, categoría, stock y proveedor",
-        "src": "assets/don-perico/08-inventario.webp"
-      },
-      {
-        "label": "Categorías",
-        "caption": "Categorías · Administración de categorías y subcategorías del catálogo",
-        "src": "assets/don-perico/09-categorias.webp"
-      },
-      {
-        "label": "Proveedores",
-        "caption": "Proveedores · Directorio de proveedores, datos de contacto y control de pagos",
-        "src": "assets/don-perico/10-proveedores.webp"
-      },
-      {
-        "label": "Usuarios",
-        "caption": "Gestión de empleados · Administración de personal interno, cargos y sueldos",
-        "src": "assets/don-perico/11-empleados.webp"
-      },
-      {
-        "label": "Informes",
-        "caption": "Reportes · Exportación de informes en PDF y Excel para ventas, inventario, proveedores y devoluciones",
-        "src": "assets/don-perico/12-informes.webp"
-      },
-      {
-        "label": "Ticket PDF",
-        "caption": "Comprobante PDF · Ticket de venta generado dinámicamente con Dompdf, detalle de productos y total",
-        "src": "assets/don-perico/14-ticket-pdf.webp"
+        "label": "Facturas",
+        "caption": "Pagos a proveedores · Control de facturas pendientes, vencimientos y registro de pago",
+        "src": "assets/don-perico/dp-08-facturas.png"
       }
     ]
   },
   "vet": {
     "meta": "06 / 08 · GESTIÓN CLÍNICA",
     "title": "SistemaVet",
-    "summary": "Migrado a Laravel con autenticación, middleware por rol (Administrador, Recepcionista, Veterinario, Farmacéutico y Laboratorio) y pruebas automatizadas en PHPUnit. Conecta la agenda de recepción y ficha clínica del paciente con la emisión y dispensación atómica de recetas en farmacia (con descuento de stock e historial de movimientos) y el ciclo de órdenes de exámenes en laboratorio.",
+    "summary": "Desarrollado en Laravel con autenticación, middleware por rol (Administrador, Recepcionista, Veterinario, Farmacéutico y Laboratorio) y pruebas automatizadas en PHPUnit. Conecta la agenda de recepción y ficha clínica del paciente con la emisión y dispensación atómica de recetas en farmacia (con descuento de stock e historial de movimientos) y el ciclo de órdenes de exámenes en laboratorio.",
     "stack": [
       "Laravel",
       "PHP",
@@ -365,22 +330,27 @@ const projectDetails = {
       {
         "label": "Panel",
         "caption": "Panel de administración · Indicadores clínicos, accesos por área y gestión de usuarios por rol",
-        "src": "assets/sistemavet/panel.webp"
+        "src": "assets/sistemavet/vet-panel.png"
       },
       {
         "label": "Consulta",
         "caption": "Consulta veterinaria · Ficha del paciente, agenda de citas e historial clínico integrado",
-        "src": "assets/sistemavet/consulta.webp"
+        "src": "assets/sistemavet/vet-consulta.png"
       },
       {
         "label": "Farmacia",
         "caption": "Farmacia veterinaria · Dispensación de recetas con descuento de stock y alertas de reposición",
-        "src": "assets/sistemavet/farmacia.webp"
+        "src": "assets/sistemavet/vet-farmacia.png"
       },
       {
         "label": "Laboratorio",
         "caption": "Laboratorio · Órdenes de exámenes, programación de muestras y carga de resultados",
-        "src": "assets/sistemavet/laboratorio.webp"
+        "src": "assets/sistemavet/vet-laboratorio.png"
+      },
+      {
+        "label": "Acceso",
+        "caption": "Acceso de personal · Login split-screen con identidad clínica y control de roles",
+        "src": "assets/sistemavet/vet-login.png"
       }
     ]
   },
@@ -399,37 +369,32 @@ const projectDetails = {
       {
         "label": "Resumen",
         "caption": "Resumen ejecutivo · Indicadores generales de atenciones, esperas y cumplimiento",
-        "src": "assets/cesfam/cesfam-0.webp"
+        "src": "assets/cesfam/cesfam-resumen.png"
       },
       {
         "label": "Seguimiento",
-        "caption": "Seguimiento operativo · Alertas activas y acciones sugeridas por área",
-        "src": "assets/cesfam/cesfam-1.webp"
+        "caption": "Seguimiento operativo · Quiebres de stock, comparativa mensual y alertas priorizadas",
+        "src": "assets/cesfam/cesfam-seguimiento.png"
       },
       {
         "label": "Atenciones",
-        "caption": "Atenciones · Evolución mensual, tiempos de espera y tasas de inasistencia",
-        "src": "assets/cesfam/cesfam-2.webp"
+        "caption": "Atenciones · Administración de atenciones, tiempos de espera y tasas de inasistencia",
+        "src": "assets/cesfam/cesfam-atenciones.png"
       },
       {
         "label": "Insumos",
         "caption": "Insumos · Control de inventario y detección de stock bajo el mínimo",
-        "src": "assets/cesfam/cesfam-3.webp"
+        "src": "assets/cesfam/cesfam-insumos.png"
       },
       {
         "label": "Situaciones",
-        "caption": "Situaciones críticas · Consolidado de incidencias que requieren gestión",
-        "src": "assets/cesfam/cesfam-4.webp"
+        "caption": "Situaciones críticas · Consolidado de incidencias y acciones sugeridas",
+        "src": "assets/cesfam/cesfam-situaciones.png"
       },
       {
         "label": "Acceso",
         "caption": "Acceso · Pantalla de inicio de sesión del panel operativo",
-        "src": "assets/cesfam/cesfam-5.webp"
-      },
-      {
-        "label": "Móvil",
-        "caption": "Vista móvil · Adaptación responsiva del tablero para consulta en terreno",
-        "src": "assets/cesfam/cesfam-6.webp"
+        "src": "assets/cesfam/cesfam-acceso.png"
       }
     ]
   }

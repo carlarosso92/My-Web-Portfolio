@@ -88,10 +88,18 @@ window.setCanastaFilter = function (id) {
   renderCanastaModal();
 };
 
-document.getElementById('openCanastaModalBtn').addEventListener('click', () => {
+window.openCanastaReport = function () {
+  if (typeof projectDialog !== 'undefined' && projectDialog.open) {
+    projectDialog.close();
+  }
   renderCanastaModal();
   canastaDialog.showModal();
-});
+};
+
+const openCanastaBtn = document.getElementById('openCanastaModalBtn');
+if (openCanastaBtn) {
+  openCanastaBtn.addEventListener('click', window.openCanastaReport);
+}
 
 document.getElementById('closeCanastaModalBtn').addEventListener('click', () => {
   canastaDialog.close();
