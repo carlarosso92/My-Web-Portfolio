@@ -195,37 +195,42 @@ const projectDetails = {
   "siglo": {
     "meta": "05 / 08 · GESTIÓN WEB",
     "title": "Restaurante Siglo XXI",
-    "summary": "Sistema de gestión para restaurantes con vistas diferenciadas según rol. El cliente arma su pedido desde la carta digital y cocina lo recibe en tiempo real; administración gestiona usuarios, mesas y productos; bodega controla stock, ingredientes, recetas y pedidos a proveedores; y finanzas resume los movimientos del negocio.",
+    "summary": "Migrado a Laravel con autenticación y middleware por rol, precios validados en servidor y pruebas automatizadas en PHPUnit. El cliente arma su pedido desde la carta digital; cocina gestiona la cola FIFO y descuenta automáticamente los ingredientes según cada receta al marcar un pedido listo; bodega controla stock, recetas y reposición a proveedores; administración gestiona usuarios, mesas y productos; y finanzas consolida ingresos, egresos y utilidad por periodo.",
     "stack": [
+      "Laravel",
       "PHP",
       "MySQL",
-      "CSS"
+      "PHPUnit"
     ],
-    "cover": 1,
+    "cover": 0,
     "screens": [
       {
-        "label": "Acceso",
-        "src": "assets/restaurante-siglo-xxi/siglo-0.webp"
+        "label": "Carta digital · Selección de mesa, carrito en sesión y precios validados en servidor",
+        "src": "assets/restaurante-siglo-xxi/carta.webp"
       },
       {
-        "label": "Carta digital",
-        "src": "assets/restaurante-siglo-xxi/siglo-1.webp"
+        "label": "Monitor de cocina · Cola FIFO con descuento automático de stock por receta",
+        "src": "assets/restaurante-siglo-xxi/cocina.webp"
       },
       {
-        "label": "Monitor de cocina",
-        "src": "assets/restaurante-siglo-xxi/siglo-2.webp"
+        "label": "Bodega e inventario · Control de insumos y alertas de stock bajo el mínimo",
+        "src": "assets/restaurante-siglo-xxi/bodega.webp"
       },
       {
-        "label": "Pedidos a proveedores",
-        "src": "assets/restaurante-siglo-xxi/siglo-3.webp"
+        "label": "Gestión de recetas · Ingredientes y cantidades vinculadas a cada plato",
+        "src": "assets/restaurante-siglo-xxi/recetas.webp"
       },
       {
-        "label": "Resumen financiero",
-        "src": "assets/restaurante-siglo-xxi/siglo-4.webp"
+        "label": "Pedidos a proveedores · Órdenes con ítems y reposición automática al recibir",
+        "src": "assets/restaurante-siglo-xxi/proveedores.webp"
       },
       {
-        "label": "Vista móvil",
-        "src": "assets/restaurante-siglo-xxi/siglo-5.webp"
+        "label": "Resumen financiero · Ingresos, egresos, utilidad neta y filtro por periodo",
+        "src": "assets/restaurante-siglo-xxi/finanzas.webp"
+      },
+      {
+        "label": "Panel de administración · Gestión de usuarios, roles, mesas y carta",
+        "src": "assets/restaurante-siglo-xxi/admin.webp"
       }
     ]
   },

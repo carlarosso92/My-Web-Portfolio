@@ -347,21 +347,22 @@
 
           <h3 class="text-lg font-bold text-ink mb-2">Restaurante Siglo XXI</h3>
           <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
-            Pedidos, cocina, bodega y finanzas conectados en un sistema web por roles.
+            Pedidos, cocina, bodega y finanzas conectados en un sistema web por roles, con descuento automático de stock por receta.
           </p>
           <button type="button" class="project-cover mb-5" onclick="openProjectModal('siglo', 'capturas')" aria-label="Abrir galería de Restaurante Siglo XXI">
-            <img src="assets/restaurante-siglo-xxi/siglo-1.webp" alt="Carta digital" loading="lazy">
+            <img src="assets/restaurante-siglo-xxi/carta.webp" alt="Carta digital" loading="lazy">
           </button>
           <div class="flex flex-wrap gap-1.5 mb-4 font-mono text-[11px]">
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 1)">Carta</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 2)">Cocina</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 3)">Bodega</button>
-            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 4)">Finanzas</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 0)">Carta</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 1)">Cocina</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 2)">Bodega</button>
+            <button type="button" class="area tab-pill px-2 py-1 rounded" onclick="openProjectModal('siglo', 'capturas', 5)">Finanzas</button>
           </div>
           <div class="flex flex-wrap gap-1.5 mb-4 mt-auto">
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">Laravel</span>
             <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">PHP</span>
             <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">MySQL</span>
-            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">CSS</span>
+            <span class="font-mono text-[11px] stack-tag px-2 py-0.5 rounded">PHPUnit</span>
           </div>
 
           <div class="pt-3 border-t border-lilac/15 font-mono text-[11px]">
@@ -494,7 +495,7 @@
             </div>
             <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2 items-baseline">
               <dt class="font-mono text-xs text-lilacLight uppercase tracking-wider">Backend</dt>
-              <dd class="sm:col-span-2 text-sm text-ink">PHP · Python · Flask</dd>
+              <dd class="sm:col-span-2 text-sm text-ink">PHP · Laravel · Python · Flask</dd>
             </div>
             <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2 items-baseline">
               <dt class="font-mono text-xs text-lilacLight uppercase tracking-wider">Bases de datos</dt>
@@ -502,7 +503,7 @@
             </div>
             <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2 items-baseline">
               <dt class="font-mono text-xs text-lilacLight uppercase tracking-wider">Automatización y QA</dt>
-              <dd class="sm:col-span-2 text-sm text-ink">Selenium · Excel · Pruebas funcionales</dd>
+              <dd class="sm:col-span-2 text-sm text-ink">Selenium · Playwright · Postman · Excel · Pruebas funcionales</dd>
             </div>
           </dl>
         </div>
