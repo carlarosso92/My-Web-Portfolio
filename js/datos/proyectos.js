@@ -265,7 +265,7 @@ const projectDetails = {
   "perico": {
     "meta": "05 / 08 · COMERCIO WEB",
     "title": "Don Perico",
-    "summary": "Sistema integral de comercio y gestión interna diseñado a partir de levantamiento de requisitos y modelado UML, con accesos diferenciados para Cliente, Empleado y Administrador. La tienda ofrece portada de ofertas, catálogo filtrable por categorías y subcategorías y reservas online; empleados operan punto de venta con descuentos, gestión de reservas y devoluciones; y administración controla inventario con código de barras, categorías, proveedores, personal y reportes en PDF y Excel.",
+    "summary": "Sistema integral de comercio y gestión interna diseñado a partir de levantamiento de requisitos y modelado UML, con accesos diferenciados para Cliente, Empleado y Administrador. La tienda ofrece portada de ofertas, catálogo filtrable por categorías y subcategorías y reservas online; al finalizar una venta o reserva, el sistema automatiza el cálculo de descuentos vigentes, la actualización de stock y la generación inmediata de la boleta/comprobante en PDF con Dompdf. Administración controla además inventario con código de barras, ingreso de productos vinculados a factura de proveedor, personal y reportes en PDF y Excel.",
     "stack": [
       "PHP",
       "MySQL",
@@ -309,9 +309,9 @@ const projectDetails = {
         "src": "assets/don-perico/dp-07-agregar-producto.png"
       },
       {
-        "label": "Facturas",
-        "caption": "Pagos a proveedores · Control de facturas pendientes, vencimientos y registro de pago",
-        "src": "assets/don-perico/dp-08-facturas.png"
+        "label": "Boleta PDF",
+        "caption": "Boleta automática en PDF · Al finalizar una venta se genera automáticamente con Dompdf el comprobante con correlativo, fecha, detalle de ítems, descuentos aplicados y total",
+        "src": "assets/don-perico/14-ticket-pdf.webp"
       }
     ]
   },
