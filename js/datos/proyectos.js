@@ -13,7 +13,7 @@ const projectDetails = {
     "screens": [
       {
         "label": "Campamento",
-        "caption": "Campamento · Hub principal del estudiante con acceso al mapa, avance y perfil",
+        "caption": "Campamento · Pantalla principal del estudiante con acceso al mapa, avance y perfil",
         "src": "assets/queryquest/query-0.webp"
       },
       {
@@ -28,7 +28,7 @@ const projectDetails = {
       },
       {
         "label": "Editor SQL",
-        "caption": "Editor SQL · Resolución de la misión 30 con ejecución de consultas y feedback inmediato",
+        "caption": "Editor de consultas (SQL) · Resolución de la misión 30 con ejecución en vivo y retroalimentación inmediata",
         "src": "assets/queryquest/query-3.webp"
       },
       {
@@ -88,7 +88,7 @@ const projectDetails = {
       {
         "src": "assets/mum/mum-0.webp",
         "label": "Aves",
-        "caption": "Catálogo de aves · Fichas de especies registradas en el humedal Mayaca (entorno QA)"
+        "caption": "Catálogo de aves · Fichas de especies registradas en el humedal Mayaca (entorno de pruebas QA)"
       },
       {
         "src": "assets/mum/mum-1.webp",
@@ -108,7 +108,7 @@ const projectDetails = {
       {
         "src": "assets/mum/mum-4.webp",
         "label": "Móvil",
-        "caption": "Vista móvil · Validación QA de lugares y navegación responsiva en teléfono"
+        "caption": "Vista móvil · Validación de pruebas (QA) y navegación adaptada a teléfono"
       }
     ],
     "sections": [
@@ -159,7 +159,7 @@ const projectDetails = {
       },
       {
         "label": "Recolección",
-        "caption": "Precios recolectados · Scraping con Selenium y registro filtrado en SQL Server",
+        "caption": "Precios recolectados · Recolección automática en supermercados (scraping con Selenium) y almacenamiento en base de datos",
         "src": "assets/canasta-basica/precios-1.webp"
       },
       {
@@ -208,7 +208,7 @@ const projectDetails = {
       },
       {
         "label": "Móvil",
-        "caption": "Vista móvil · Adaptación responsiva del catálogo y reseñas en pantalla pequeña",
+        "caption": "Vista móvil · Diseño adaptado a teléfono para explorar el catálogo y leer reseñas",
         "src": "assets/cineteca/cine-5.webp"
       }
     ]
@@ -237,7 +237,7 @@ const projectDetails = {
       },
       {
         "label": "Cocina",
-        "caption": "Monitor de cocina (Rol Chef) · Cola FIFO en vivo con preparación, despacho e historial de pedidos",
+        "caption": "Monitor de cocina (Rol Chef) · Cola por orden de llegada (FIFO) en vivo con preparación, despacho e historial de pedidos",
         "src": "assets/restaurante-siglo-xxi/rest-cocina.png?v=20261217v2"
       },
       {
@@ -262,7 +262,7 @@ const projectDetails = {
       },
       {
         "label": "Proveedores",
-        "caption": "Pedidos a proveedores · Calculadora de abastecimiento sugerido, creación en modal y recepción directa al stock",
+        "caption": "Pedidos a proveedores · Calculadora de abastecimiento sugerido, creación en ventana emergente y recepción directa al stock",
         "src": "assets/restaurante-siglo-xxi/rest-proveedores.png?v=20261217v2"
       },
       {
@@ -325,7 +325,7 @@ const projectDetails = {
       },
       {
         "label": "Punto de Venta",
-        "caption": "Caja / POS · Buscador rápido, alertas de stock, descuentos aplicados automáticamente y carrito en caja",
+        "caption": "Caja / Punto de venta (POS) · Buscador rápido, alertas de stock, descuentos aplicados automáticamente y carrito en caja",
         "src": "assets/don-perico/dp-06-ventas.png?v=20261217"
       },
       {
@@ -374,7 +374,7 @@ const projectDetails = {
       },
       {
         "label": "Acceso",
-        "caption": "Acceso de personal · Login split-screen con identidad clínica y control de roles",
+        "caption": "Acceso de personal · Inicio de sesión en pantalla dividida con identidad clínica y control de roles",
         "src": "assets/sistemavet/vet-login.png?v=20261217"
       }
     ]
