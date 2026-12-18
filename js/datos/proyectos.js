@@ -339,7 +339,7 @@ const projectDetails = {
   "vet": {
     "meta": "06 / 08 · GESTIÓN CLÍNICA",
     "title": "SistemaVet",
-    "summary": "Sistema de gestión clínica pensado para coordinar a todo el equipo de una veterinaria (administración, recepción, veterinarios, farmacia y laboratorio) sin depender de papeles sueltos. Conecta el registro de tutores y mascotas con la agenda de citas y la ficha clínica de cada consulta. Cuando el veterinario indica un tratamiento o examen, farmacia puede entregar la receta descontando el stock automáticamente y laboratorio sube los resultados directo a la ficha del paciente.",
+    "summary": "Plataforma web diseñada para modernizar la operación de clínicas veterinarias que llevaban sus registros en papel u hojas de cálculo, centralizando toda la información con acceso controlado por rol. Cada integrante del equipo —Administración, Recepción, Veterinario, Farmacia y Laboratorio— ingresa únicamente a las pantallas que le corresponden según su cargo. Conecta el registro de tutores y mascotas, la agenda de citas y turnos, y el historial clínico persistente con la entrega de recetas en farmacia (descontando el stock automáticamente) y la carga de resultados de laboratorio directo a la ficha del paciente.",
     "stack": [
       "Laravel",
       "PHP",
