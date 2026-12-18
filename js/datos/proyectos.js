@@ -73,8 +73,8 @@ const projectDetails = {
     "title": "MUM · Museo Urbano del Mayaca",
     "summary": "Proyecto colaborativo de AIEP Valparaíso creado para acercar la biodiversidad y los ocho sectores del humedal Mayaca (entre Quillota y La Cruz) a la comunidad. Mi aporte abarcó desde definir qué necesitaba el sitio y reorganizar toda su información para que sea fácil de consultar, hasta comprobar que cada pantalla funcionara correctamente tanto en computador como en teléfono antes de su publicación.",
     "externalLink": {
-      "label": "Ver sitio QA ↗",
-      "url": "https://mum-front-qa.pages.dev/"
+      "label": "Ver sitio oficial ↗",
+      "url": "https://humedalmum.cl/"
     },
     "stack": [
       "Análisis de requisitos",
